@@ -10,7 +10,8 @@ use ieee.numeric_std.all;
 
 entity Rounder is
   generic (
-    ROUND_WIDTH : natural := 6
+    ROUND_WIDTH : natural := 6;
+    LAST_ROUND: natural := 42
   );
   port (
     sel_source  : in std_logic;
@@ -28,7 +29,7 @@ begin
   process (round_reg)
   begin
     -- final_round is a signal which store if next round is the 43 (= 44 because 0 was included) round
-    if (unsigned(round_reg) = 42) then
+    if (unsigned(round_reg) = LAST_ROUND) then
       final_round <= '1';
     else
       final_round <= '0';

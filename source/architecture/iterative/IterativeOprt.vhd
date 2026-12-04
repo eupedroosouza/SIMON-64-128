@@ -4,8 +4,9 @@ use ieee.numeric_std.all;
 
 entity IterativeOprt is
   generic (
-    DATA_WIDTH  : natural := 32;
-    ROUND_WIDTH : natural := 6
+    ROUNDS_PER_CLOCK : natural := 1;
+    DATA_WIDTH       : natural := 32;
+    ROUND_WIDTH      : natural := 6
   );
   port (
     x           : in std_logic_vector((DATA_WIDTH - 1) downto 0);
@@ -51,7 +52,7 @@ begin
 
   rounder : entity work.Rounder
     generic map(
-      ROUND_WIDTH => ROUND_WIDTH
+      ROUND_WIDTH      => ROUND_WIDTH
     )
     port map
     (
