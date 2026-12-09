@@ -26,9 +26,11 @@ entity IterativeOprt is
 end entity;
 
 architecture rtl of IterativeOprt is
-  signal round                                                                                    : std_logic_vector((ROUND_WIDTH - 1) downto 0);
-  signal x_reg, y_reg, new_x_reg, new_y_reg, round_key_0, func_result, chiper_x_reg, chiper_y_reg : std_logic_vector((DATA_WIDTH - 1) downto 0);
-  signal aux_final_round                                                                          : std_logic;
+  signal current_round                                                  : std_logic_vector((ROUND_WIDTH - 1) downto 0);
+  signal k3_reg, k2_reg, k1_reg, k0_reg                         : std_logic_vector((DATA_WIDTH - 1) downto 0);
+  signal round_key_3, round_key_2, round_key_1, round_key_0     : std_logic_vector((DATA_WIDTH - 1) downto 0);
+  signal x_reg, y_reg, new_x, new_y, chiper_x_reg, chiper_y_reg : std_logic_vector((DATA_WIDTH - 1) downto 0);
+  signal aux_final_round                                        : std_logic;
 begin
 
   -- def input register (x_reg, y_reg)
@@ -40,8 +42,8 @@ begin
         y_reg <= (others => '0');
       else
         if (sel_input = '0') then
-          x_reg <= new_x_reg;
-          y_reg <= new_y_reg;
+          x_reg <= new_x;
+          y_reg <= new_y;
         else
           x_reg <= x;
           y_reg <= y;
@@ -50,49 +52,65 @@ begin
     end if;
   end process;
 
+  -- def k3, k2, k1, k0
+  process (clk)
+  begin
+    if (rising_edge(clk)) then
+      if (reset = '1') then
+        k3_reg <= (others => '0');
+        k2_reg <= (others => '0');
+        k1_reg <= (others => '0');
+        k0_reg <= (others => '0');
+      else
+        if (sel_input = '0') then
+          k3_reg <= round_key_3;
+          k2_reg <= round_key_2;
+          k1_reg <= round_key_1;
+          k0_reg <= round_key_0;
+        else
+          k3_reg <= k3;
+          k2_reg <= k2;
+          k1_reg <= k1;
+          k0_reg <= k0;
+        end if;
+      end if;
+    end if;
+  end process;
+
   rounder : entity work.Rounder
     generic map(
-      ROUND_WIDTH      => ROUND_WIDTH
+      ROUND_WIDTH => ROUND_WIDTH
     )
     port map
     (
       sel_source  => sel_input,
       clk         => clk,
       reset       => reset,
-      round       => round,
+      round       => current_round,
       final_round => aux_final_round
     );
 
-  round_key : entity work.RoundKey
+  round : entity work.Round
     generic map(
-      ROUND_WIDTH => ROUND_WIDTH,
-      DATA_WIDTH  => DATA_WIDTH
+      DATA_WIDTH  => DATA_WIDTH,
+      ROUND_WIDTH => ROUND_WIDTH
     )
     port map
     (
-      round       => round,
-      k3          => k3,
-      k2          => k2,
-      k1          => k1,
-      k0          => k0,
-      sel_input   => sel_input,
-      clk         => clk,
-      reset       => reset,
-      round_key_0 => round_key_0
+      round       => current_round,
+      x           => x_reg,
+      y           => y_reg,
+      k3          => k3_reg,
+      k2          => k2_reg,
+      k1          => k1_reg,
+      k0          => k0_reg,
+      round_key_3 => round_key_3,
+      round_key_2 => round_key_2,
+      round_key_1 => round_key_1,
+      round_key_0 => round_key_0,
+      chiper_x    => new_x,
+      chiper_y    => new_y
     );
-
-  func : entity work.Func
-    generic map(
-      DATA_WIDTH => DATA_WIDTH
-    )
-    port map
-    (
-      x      => x_reg,
-      result => func_result
-    );
-
-  new_x_reg <= y_reg xor func_result xor round_key_0;
-  new_y_reg <= x_reg;
 
   final_round <= aux_final_round;
   process (clk)
@@ -102,8 +120,8 @@ begin
         chiper_x_reg <= (others => '0');
         chiper_y_reg <= (others => '0');
       elsif (en_out = '1') then
-        chiper_x_reg <= new_x_reg;
-        chiper_y_reg <= new_y_reg;
+        chiper_x_reg <= new_x;
+        chiper_y_reg <= new_y;
       end if;
     end if;
   end process;

@@ -64,7 +64,7 @@ begin
       wait until rising_edge(clk);
     end loop;
 
-    wait for 1 ns;
+    wait for 5 ns;
     assert (chiper_x = x"44C8FC20" or not chiper_y = x"B9DFA07A")
       report "ERRO: Incorret chiper, expected: x = 44C8FC20 and y = B9DFA07A!"
       severity failure;
