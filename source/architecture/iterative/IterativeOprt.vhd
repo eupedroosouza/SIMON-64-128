@@ -4,7 +4,6 @@ use ieee.numeric_std.all;
 
 entity IterativeOprt is
   generic (
-    ROUNDS_PER_CLOCK : natural := 1;
     DATA_WIDTH       : natural := 32;
     ROUND_WIDTH      : natural := 6
   );
@@ -120,8 +119,8 @@ begin
         chiper_x_reg <= (others => '0');
         chiper_y_reg <= (others => '0');
       elsif (en_out = '1') then
-        chiper_x_reg <= new_x;
-        chiper_y_reg <= new_y;
+        chiper_x_reg <= x_reg;
+        chiper_y_reg <= y_reg;
       end if;
     end if;
   end process;

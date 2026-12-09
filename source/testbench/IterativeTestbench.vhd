@@ -15,7 +15,7 @@ architecture rtl of IterativeTestbench is
 
 begin
 
-  dut : entity work.Simon
+  dut : entity work.Simon(Iterative)
     generic map(
       DATA_WIDTH => DATA_WIDTH
     )
@@ -63,6 +63,9 @@ begin
     for i in 1 to 44 loop
       wait until rising_edge(clk);
     end loop;
+
+    -- wait to save values to output
+    wait until rising_edge(clk);
 
     wait for 5 ns;
     assert (chiper_x = x"44C8FC20" or not chiper_y = x"B9DFA07A")

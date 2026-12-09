@@ -6,12 +6,12 @@ use ieee.numeric_std.all;
 -- clk = clock pulse
 -- reset = reset register
 -- round = current round (used in next steps) 
--- final_round = indicates if the next is the 44 round
+-- final_round = indicates if is the 44 round (43 because start with zeros)
 
 entity Rounder is
   generic (
     ROUND_WIDTH : natural := 6;
-    LAST_ROUND: natural := 42
+    LAST_ROUND: natural := 43
   );
   port (
     sel_source  : in std_logic;
