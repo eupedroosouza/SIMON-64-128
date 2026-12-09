@@ -35,26 +35,27 @@ begin
 
   process
   begin
+    clk <= '0';
     wait for 10 ns;
     clk <= '1';
     wait for 10 ns;
-    clk <= '0';
   end process;
 
   process
   begin
+
+    -- values from Simon/Spech Initial Paper, B. Simon Test Vectors
+    x  <= x"656b696c";
+    y  <= x"20646e75";
+    k3 <= x"1b1a1918";
+    k2 <= x"13121110";
+    k1 <= x"0b0a0908";
+    k0 <= x"03020100";
+
     -- reset
     reset <= '1';
     wait until rising_edge(clk);
-
-    -- values from Simon/Spech Initial Paper, B. Simon Test Vectors
     reset <= '0';
-    x     <= x"656b696c";
-    y     <= x"20646e75";
-    k3    <= x"1b1a1918";
-    k2    <= x"13121110";
-    k1    <= x"0b0a0908";
-    k0    <= x"03020100";
 
     -- load
     wait until rising_edge(clk);
@@ -69,7 +70,7 @@ begin
 
     wait for 5 ns;
     assert (chiper_x = x"44C8FC20" or not chiper_y = x"B9DFA07A")
-      report "ERRO: Incorret chiper, expected: x = 44C8FC20 and y = B9DFA07A!"
+    report "ERRO: Incorret chiper, expected: x = 44C8FC20 and y = B9DFA07A!"
       severity failure;
 
     wait;

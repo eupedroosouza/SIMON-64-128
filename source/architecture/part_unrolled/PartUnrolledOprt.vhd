@@ -31,7 +31,7 @@ entity PartUnrolledOprt is
     chiper_y    : out std_logic_vector((DATA_WIDTH - 1) downto 0)
 
   );
-end entity PartUnrolledOprt;
+end entity;
 
 architecture rtl of PartUnrolledOprt is
  constant LAST_ROUND : natural := ROUNDS_SIZE - ROUNDS_PER_CLOCK;
