@@ -1,0 +1,1995 @@
+# Reading C:/altera/13.0/modelsim_ase/tcl/vsim/pref.tcl 
+# Project file C:/Users/Willian_AC/Desktop/PD2 trabalho/simulação modelSim/work/work/work/work/pipeline.mpf was not found.
+# Unable to open project.
+# Loading project iter
+# Compile of simon_iter.vhd failed with 3 errors.
+# Compile of simon_round.vhd was successful.
+# Compile of tb_simon_iter.vhd was successful.
+# 3 compiles, 1 failed with 3 errors. 
+# Compile of simon_iter.vhd was successful.
+# Compile of simon_round.vhd was successful.
+# Compile of tb_simon_iter.vhd was successful.
+# 3 compiles, 0 failed with no errors. 
+vsim work.simon_iter
+# vsim work.simon_iter 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.simon_iter(rtl)
+# Loading work.simon_round(rtl)
+radix hex
+# hexadecimal
+add wave *
+run 200 us
+run 200 us
+run 200 us
+run 200 us
+run 200 us
+wave zoom full
+# {0 ps} {1050 us}
+quit -sim 
+# reading modelsim.ini
+# reading C:\altera\13.0\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project unrolled
+vsim work.simon_unrolled
+# vsim work.simon_unrolled 
+# ** Error: (vsim-3170) Could not find 'C:/Users/Willian_AC/Desktop/PD2 trabalho/simulação modelSim/simon_unrolled/work.simon_unrolled'.
+# 
+# Error loading design
+# Compile of simon_round.vhd was successful.
+# Compile of simon_unrolled.vhd was successful.
+# Compile of tb_simon_unrolled.vhd was successful.
+# 3 compiles, 0 failed with no errors. 
+vsim work.simon_unrolled
+# vsim work.simon_unrolled 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.simon_unrolled(rtl)
+# Loading work.simon_round(rtl)
+radix hex
+# hexadecimal
+add wave *
+run 200 us
+run 200 us
+run 200 us
+run 200 us
+wave zoom full
+# {0 ps} {840 us}
+quit -sim
+# reading modelsim.ini
+# reading C:\altera\13.0\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project unrolled4
+# Compile of simon_round.vhd was successful.
+# Compile of simon_unrolled4.vhd was successful.
+# Compile of tb_simon_unrolled4.vhd was successful.
+# 3 compiles, 0 failed with no errors. 
+vsim work.simon_unrolled4
+# vsim work.simon_unrolled4 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.simon_unrolled4(rtl)
+# Loading work.simon_round(rtl)
+radix hex
+# hexadecimal
+add wave *
+run 200 us
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Region: /simon_unrolled4/g(3)
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Region: /simon_unrolled4/g(2)
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Region: /simon_unrolled4/g(1)
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Region: /simon_unrolled4/g(0)
+run 200 us
+run 200 us
+run 200 us
+run 200 us
+wave zoom full
+# {0 ps} {1050 us}
+quit -sim
+# reading modelsim.ini
+# reading C:\altera\13.0\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project pipeline
+# Compile of simon_pipeline.vhd failed with 3 errors.
+# Compile of simon_round.vhd was successful.
+# Compile of tb_simon_pipeline.vhd was successful.
+# 3 compiles, 1 failed with 3 errors. 
+# Compile of simon_pipeline.vhd was successful.
+# Compile of simon_round.vhd was successful.
+# Compile of tb_simon_pipeline.vhd was successful.
+# 3 compiles, 0 failed with no errors. 
+vsim work.simon_pipeline
+# vsim work.simon_pipeline 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.simon_pipeline(rtl)
+# Loading work.simon_round(rtl)
+radix hex
+# hexadecimal
+add wave *
+run 200 us
+run 200 us
+
+run 200 us
+run 200 us
+
+run 200 us
+wave zoom full
+# {0 ps} {1050 us}
+quit -sim
+# reading modelsim.ini
+# reading C:\altera\13.0\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project pipeline
+# Compile of Pipeline.vhd failed with 5 errors.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 8 compiles, 1 failed with 5 errors. 
+# Compile of Pipeline.vhd was successful.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 8 compiles, 0 failed with no errors. 
+vsim work.pipeline
+# vsim work.pipeline 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.pipeline(structural)
+# Loading work.pipelinectrl(rtl)
+# Loading work.pipelineoprt(rtl)
+radix hex
+# hexadecimal
+add wave *
+run 200 us
+run 200 ns
+run 200 ns
+run 200 ns
+run 200 us
+run -all
+run -all
+run -all
+run 200 us
+run 200 us
+wave zoom full
+# {0 ps} {840630 ns}
+vsim cycloneiii.cycloneiii_and1
+# vsim cycloneiii.cycloneiii_and1 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.vital_timing(body)
+# Loading ieee.vital_primitives(body)
+# Loading cycloneiii.cycloneiii_atom_pack(body)
+# Loading cycloneiii.cycloneiii_and1(altvital)
+add wave *
+run -all
+run -all
+radix hex
+# hexadecimal
+add wave *
+restart -f
+# Break key hit 
+quit -sim
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work 
+# ** Error: (vsim-3170) Could not find 'C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work.work'.
+# 
+# Error loading design
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(sim)
+# Loading work.pipeline(structural)
+# Loading work.pipelinectrl(rtl)
+# Loading work.pipelineoprt(rtl)
+add wave *
+run -all
+# ** Note: Vetor 1: PASS
+#    Time: 470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 2: PASS
+#    Time: 480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 3: PASS
+#    Time: 490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 4: PASS
+#    Time: 500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 5: PASS
+#    Time: 510 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 6: PASS
+#    Time: 520 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 7: PASS
+#    Time: 530 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 8: PASS
+#    Time: 540 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 9: PASS
+#    Time: 550 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 10: PASS
+#    Time: 560 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 11: PASS
+#    Time: 570 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 12: PASS
+#    Time: 580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 13: PASS
+#    Time: 590 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 14: PASS
+#    Time: 600 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 15: PASS
+#    Time: 610 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 16: PASS
+#    Time: 620 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 17: PASS
+#    Time: 630 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 18: PASS
+#    Time: 640 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 19: PASS
+#    Time: 650 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 20: PASS
+#    Time: 660 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 21: PASS
+#    Time: 670 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 22: PASS
+#    Time: 680 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 23: PASS
+#    Time: 690 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 24: PASS
+#    Time: 700 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 25: PASS
+#    Time: 710 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 26: PASS
+#    Time: 720 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 27: PASS
+#    Time: 730 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 28: PASS
+#    Time: 740 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 29: PASS
+#    Time: 750 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 30: PASS
+#    Time: 760 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 31: PASS
+#    Time: 770 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 32: PASS
+#    Time: 780 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 33: PASS
+#    Time: 790 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 34: PASS
+#    Time: 800 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 35: PASS
+#    Time: 810 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 36: PASS
+#    Time: 820 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 37: PASS
+#    Time: 830 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 38: PASS
+#    Time: 840 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 39: PASS
+#    Time: 850 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 40: PASS
+#    Time: 860 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 41: PASS
+#    Time: 870 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 42: PASS
+#    Time: 880 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 43: PASS
+#    Time: 890 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 44: PASS
+#    Time: 900 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 45: PASS
+#    Time: 910 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 46: PASS
+#    Time: 920 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 47: PASS
+#    Time: 930 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 48: PASS
+#    Time: 940 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 49: PASS
+#    Time: 950 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 50: PASS
+#    Time: 960 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 51: PASS
+#    Time: 970 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 52: PASS
+#    Time: 980 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 53: PASS
+#    Time: 990 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 54: PASS
+#    Time: 1 us  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 55: PASS
+#    Time: 1010 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 56: PASS
+#    Time: 1020 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 57: PASS
+#    Time: 1030 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 58: PASS
+#    Time: 1040 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 59: PASS
+#    Time: 1050 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 60: PASS
+#    Time: 1060 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 61: PASS
+#    Time: 1070 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 62: PASS
+#    Time: 1080 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 63: PASS
+#    Time: 1090 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 64: PASS
+#    Time: 1100 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 65: PASS
+#    Time: 1110 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 66: PASS
+#    Time: 1120 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 67: PASS
+#    Time: 1130 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 68: PASS
+#    Time: 1140 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 69: PASS
+#    Time: 1150 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 70: PASS
+#    Time: 1160 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 71: PASS
+#    Time: 1170 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 72: PASS
+#    Time: 1180 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 73: PASS
+#    Time: 1190 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 74: PASS
+#    Time: 1200 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 75: PASS
+#    Time: 1210 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 76: PASS
+#    Time: 1220 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 77: PASS
+#    Time: 1230 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 78: PASS
+#    Time: 1240 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 79: PASS
+#    Time: 1250 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 80: PASS
+#    Time: 1260 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 81: PASS
+#    Time: 1270 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 82: PASS
+#    Time: 1280 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 83: PASS
+#    Time: 1290 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 84: PASS
+#    Time: 1300 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 85: PASS
+#    Time: 1310 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 86: PASS
+#    Time: 1320 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 87: PASS
+#    Time: 1330 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 88: PASS
+#    Time: 1340 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 89: PASS
+#    Time: 1350 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 90: PASS
+#    Time: 1360 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 91: PASS
+#    Time: 1370 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 92: PASS
+#    Time: 1380 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 93: PASS
+#    Time: 1390 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 94: PASS
+#    Time: 1400 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 95: PASS
+#    Time: 1410 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 96: PASS
+#    Time: 1420 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 97: PASS
+#    Time: 1430 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 98: PASS
+#    Time: 1440 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 99: PASS
+#    Time: 1450 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 100: PASS
+#    Time: 1460 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 101: PASS
+#    Time: 1470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 102: PASS
+#    Time: 1480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 103: PASS
+#    Time: 1490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 104: PASS
+#    Time: 1500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 105: PASS
+#    Time: 1510 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 106: PASS
+#    Time: 1520 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 107: PASS
+#    Time: 1530 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 108: PASS
+#    Time: 1540 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 109: PASS
+#    Time: 1550 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 110: PASS
+#    Time: 1560 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 111: PASS
+#    Time: 1570 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 112: PASS
+#    Time: 1580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 113: PASS
+#    Time: 1590 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 114: PASS
+#    Time: 1600 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 115: PASS
+#    Time: 1610 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 116: PASS
+#    Time: 1620 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 117: PASS
+#    Time: 1630 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 118: PASS
+#    Time: 1640 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 119: PASS
+#    Time: 1650 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 120: PASS
+#    Time: 1660 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 121: PASS
+#    Time: 1670 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 122: PASS
+#    Time: 1680 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 123: PASS
+#    Time: 1690 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 124: PASS
+#    Time: 1700 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 125: PASS
+#    Time: 1710 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 126: PASS
+#    Time: 1720 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 127: PASS
+#    Time: 1730 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 128: PASS
+#    Time: 1740 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 129: PASS
+#    Time: 1750 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 130: PASS
+#    Time: 1760 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 131: PASS
+#    Time: 1770 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 132: PASS
+#    Time: 1780 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 133: PASS
+#    Time: 1790 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 134: PASS
+#    Time: 1800 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 135: PASS
+#    Time: 1810 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 136: PASS
+#    Time: 1820 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 137: PASS
+#    Time: 1830 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 138: PASS
+#    Time: 1840 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 139: PASS
+#    Time: 1850 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 140: PASS
+#    Time: 1860 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 141: PASS
+#    Time: 1870 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 142: PASS
+#    Time: 1880 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 143: PASS
+#    Time: 1890 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 144: PASS
+#    Time: 1900 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 145: PASS
+#    Time: 1910 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 146: PASS
+#    Time: 1920 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 147: PASS
+#    Time: 1930 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 148: PASS
+#    Time: 1940 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 149: PASS
+#    Time: 1950 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 150: PASS
+#    Time: 1960 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 151: PASS
+#    Time: 1970 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 152: PASS
+#    Time: 1980 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 153: PASS
+#    Time: 1990 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 154: PASS
+#    Time: 2 us  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 155: PASS
+#    Time: 2010 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 156: PASS
+#    Time: 2020 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 157: PASS
+#    Time: 2030 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 158: PASS
+#    Time: 2040 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 159: PASS
+#    Time: 2050 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 160: PASS
+#    Time: 2060 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 161: PASS
+#    Time: 2070 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 162: PASS
+#    Time: 2080 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 163: PASS
+#    Time: 2090 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 164: PASS
+#    Time: 2100 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 165: PASS
+#    Time: 2110 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 166: PASS
+#    Time: 2120 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 167: PASS
+#    Time: 2130 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 168: PASS
+#    Time: 2140 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 169: PASS
+#    Time: 2150 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 170: PASS
+#    Time: 2160 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 171: PASS
+#    Time: 2170 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 172: PASS
+#    Time: 2180 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 173: PASS
+#    Time: 2190 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 174: PASS
+#    Time: 2200 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 175: PASS
+#    Time: 2210 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 176: PASS
+#    Time: 2220 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 177: PASS
+#    Time: 2230 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 178: PASS
+#    Time: 2240 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 179: PASS
+#    Time: 2250 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 180: PASS
+#    Time: 2260 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 181: PASS
+#    Time: 2270 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 182: PASS
+#    Time: 2280 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 183: PASS
+#    Time: 2290 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 184: PASS
+#    Time: 2300 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 185: PASS
+#    Time: 2310 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 186: PASS
+#    Time: 2320 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 187: PASS
+#    Time: 2330 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 188: PASS
+#    Time: 2340 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 189: PASS
+#    Time: 2350 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 190: PASS
+#    Time: 2360 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 191: PASS
+#    Time: 2370 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 192: PASS
+#    Time: 2380 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 193: PASS
+#    Time: 2390 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 194: PASS
+#    Time: 2400 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 195: PASS
+#    Time: 2410 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 196: PASS
+#    Time: 2420 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 197: PASS
+#    Time: 2430 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 198: PASS
+#    Time: 2440 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 199: PASS
+#    Time: 2450 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 200: PASS
+#    Time: 2460 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 201: PASS
+#    Time: 2470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 202: PASS
+#    Time: 2480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 203: PASS
+#    Time: 2490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 204: PASS
+#    Time: 2500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: LATENCIA INICIAL: 44 ciclos
+#    Time: 2580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: RESUMO: 204/204 aprovados
+#    Time: 2580 ns  Iteration: 0  Instance: /pipelinetestbench
+# Break key hit 
+# Break in Process reg at C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/PipelineOprt.vhd line 60
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(sim)
+# Loading work.pipeline(structural)
+# Loading work.pipelinectrl(rtl)
+# Loading work.pipelineoprt(rtl)
+add wave *
+run 100 us
+# ** Note: Vetor 1: PASS
+#    Time: 470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 2: PASS
+#    Time: 480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 3: PASS
+#    Time: 490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 4: PASS
+#    Time: 500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 5: PASS
+#    Time: 510 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 6: PASS
+#    Time: 520 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 7: PASS
+#    Time: 530 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 8: PASS
+#    Time: 540 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 9: PASS
+#    Time: 550 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 10: PASS
+#    Time: 560 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 11: PASS
+#    Time: 570 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 12: PASS
+#    Time: 580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 13: PASS
+#    Time: 590 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 14: PASS
+#    Time: 600 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 15: PASS
+#    Time: 610 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 16: PASS
+#    Time: 620 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 17: PASS
+#    Time: 630 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 18: PASS
+#    Time: 640 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 19: PASS
+#    Time: 650 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 20: PASS
+#    Time: 660 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 21: PASS
+#    Time: 670 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 22: PASS
+#    Time: 680 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 23: PASS
+#    Time: 690 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 24: PASS
+#    Time: 700 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 25: PASS
+#    Time: 710 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 26: PASS
+#    Time: 720 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 27: PASS
+#    Time: 730 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 28: PASS
+#    Time: 740 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 29: PASS
+#    Time: 750 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 30: PASS
+#    Time: 760 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 31: PASS
+#    Time: 770 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 32: PASS
+#    Time: 780 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 33: PASS
+#    Time: 790 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 34: PASS
+#    Time: 800 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 35: PASS
+#    Time: 810 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 36: PASS
+#    Time: 820 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 37: PASS
+#    Time: 830 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 38: PASS
+#    Time: 840 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 39: PASS
+#    Time: 850 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 40: PASS
+#    Time: 860 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 41: PASS
+#    Time: 870 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 42: PASS
+#    Time: 880 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 43: PASS
+#    Time: 890 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 44: PASS
+#    Time: 900 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 45: PASS
+#    Time: 910 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 46: PASS
+#    Time: 920 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 47: PASS
+#    Time: 930 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 48: PASS
+#    Time: 940 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 49: PASS
+#    Time: 950 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 50: PASS
+#    Time: 960 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 51: PASS
+#    Time: 970 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 52: PASS
+#    Time: 980 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 53: PASS
+#    Time: 990 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 54: PASS
+#    Time: 1 us  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 55: PASS
+#    Time: 1010 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 56: PASS
+#    Time: 1020 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 57: PASS
+#    Time: 1030 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 58: PASS
+#    Time: 1040 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 59: PASS
+#    Time: 1050 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 60: PASS
+#    Time: 1060 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 61: PASS
+#    Time: 1070 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 62: PASS
+#    Time: 1080 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 63: PASS
+#    Time: 1090 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 64: PASS
+#    Time: 1100 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 65: PASS
+#    Time: 1110 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 66: PASS
+#    Time: 1120 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 67: PASS
+#    Time: 1130 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 68: PASS
+#    Time: 1140 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 69: PASS
+#    Time: 1150 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 70: PASS
+#    Time: 1160 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 71: PASS
+#    Time: 1170 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 72: PASS
+#    Time: 1180 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 73: PASS
+#    Time: 1190 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 74: PASS
+#    Time: 1200 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 75: PASS
+#    Time: 1210 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 76: PASS
+#    Time: 1220 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 77: PASS
+#    Time: 1230 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 78: PASS
+#    Time: 1240 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 79: PASS
+#    Time: 1250 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 80: PASS
+#    Time: 1260 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 81: PASS
+#    Time: 1270 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 82: PASS
+#    Time: 1280 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 83: PASS
+#    Time: 1290 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 84: PASS
+#    Time: 1300 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 85: PASS
+#    Time: 1310 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 86: PASS
+#    Time: 1320 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 87: PASS
+#    Time: 1330 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 88: PASS
+#    Time: 1340 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 89: PASS
+#    Time: 1350 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 90: PASS
+#    Time: 1360 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 91: PASS
+#    Time: 1370 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 92: PASS
+#    Time: 1380 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 93: PASS
+#    Time: 1390 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 94: PASS
+#    Time: 1400 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 95: PASS
+#    Time: 1410 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 96: PASS
+#    Time: 1420 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 97: PASS
+#    Time: 1430 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 98: PASS
+#    Time: 1440 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 99: PASS
+#    Time: 1450 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 100: PASS
+#    Time: 1460 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 101: PASS
+#    Time: 1470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 102: PASS
+#    Time: 1480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 103: PASS
+#    Time: 1490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 104: PASS
+#    Time: 1500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 105: PASS
+#    Time: 1510 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 106: PASS
+#    Time: 1520 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 107: PASS
+#    Time: 1530 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 108: PASS
+#    Time: 1540 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 109: PASS
+#    Time: 1550 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 110: PASS
+#    Time: 1560 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 111: PASS
+#    Time: 1570 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 112: PASS
+#    Time: 1580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 113: PASS
+#    Time: 1590 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 114: PASS
+#    Time: 1600 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 115: PASS
+#    Time: 1610 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 116: PASS
+#    Time: 1620 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 117: PASS
+#    Time: 1630 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 118: PASS
+#    Time: 1640 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 119: PASS
+#    Time: 1650 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 120: PASS
+#    Time: 1660 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 121: PASS
+#    Time: 1670 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 122: PASS
+#    Time: 1680 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 123: PASS
+#    Time: 1690 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 124: PASS
+#    Time: 1700 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 125: PASS
+#    Time: 1710 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 126: PASS
+#    Time: 1720 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 127: PASS
+#    Time: 1730 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 128: PASS
+#    Time: 1740 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 129: PASS
+#    Time: 1750 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 130: PASS
+#    Time: 1760 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 131: PASS
+#    Time: 1770 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 132: PASS
+#    Time: 1780 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 133: PASS
+#    Time: 1790 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 134: PASS
+#    Time: 1800 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 135: PASS
+#    Time: 1810 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 136: PASS
+#    Time: 1820 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 137: PASS
+#    Time: 1830 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 138: PASS
+#    Time: 1840 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 139: PASS
+#    Time: 1850 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 140: PASS
+#    Time: 1860 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 141: PASS
+#    Time: 1870 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 142: PASS
+#    Time: 1880 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 143: PASS
+#    Time: 1890 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 144: PASS
+#    Time: 1900 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 145: PASS
+#    Time: 1910 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 146: PASS
+#    Time: 1920 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 147: PASS
+#    Time: 1930 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 148: PASS
+#    Time: 1940 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 149: PASS
+#    Time: 1950 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 150: PASS
+#    Time: 1960 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 151: PASS
+#    Time: 1970 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 152: PASS
+#    Time: 1980 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 153: PASS
+#    Time: 1990 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 154: PASS
+#    Time: 2 us  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 155: PASS
+#    Time: 2010 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 156: PASS
+#    Time: 2020 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 157: PASS
+#    Time: 2030 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 158: PASS
+#    Time: 2040 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 159: PASS
+#    Time: 2050 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 160: PASS
+#    Time: 2060 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 161: PASS
+#    Time: 2070 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 162: PASS
+#    Time: 2080 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 163: PASS
+#    Time: 2090 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 164: PASS
+#    Time: 2100 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 165: PASS
+#    Time: 2110 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 166: PASS
+#    Time: 2120 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 167: PASS
+#    Time: 2130 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 168: PASS
+#    Time: 2140 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 169: PASS
+#    Time: 2150 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 170: PASS
+#    Time: 2160 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 171: PASS
+#    Time: 2170 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 172: PASS
+#    Time: 2180 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 173: PASS
+#    Time: 2190 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 174: PASS
+#    Time: 2200 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 175: PASS
+#    Time: 2210 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 176: PASS
+#    Time: 2220 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 177: PASS
+#    Time: 2230 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 178: PASS
+#    Time: 2240 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 179: PASS
+#    Time: 2250 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 180: PASS
+#    Time: 2260 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 181: PASS
+#    Time: 2270 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 182: PASS
+#    Time: 2280 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 183: PASS
+#    Time: 2290 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 184: PASS
+#    Time: 2300 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 185: PASS
+#    Time: 2310 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 186: PASS
+#    Time: 2320 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 187: PASS
+#    Time: 2330 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 188: PASS
+#    Time: 2340 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 189: PASS
+#    Time: 2350 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 190: PASS
+#    Time: 2360 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 191: PASS
+#    Time: 2370 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 192: PASS
+#    Time: 2380 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 193: PASS
+#    Time: 2390 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 194: PASS
+#    Time: 2400 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 195: PASS
+#    Time: 2410 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 196: PASS
+#    Time: 2420 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 197: PASS
+#    Time: 2430 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 198: PASS
+#    Time: 2440 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 199: PASS
+#    Time: 2450 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 200: PASS
+#    Time: 2460 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 201: PASS
+#    Time: 2470 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 202: PASS
+#    Time: 2480 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 203: PASS
+#    Time: 2490 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: Vetor 204: PASS
+#    Time: 2500 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: LATENCIA INICIAL: 44 ciclos
+#    Time: 2580 ns  Iteration: 0  Instance: /pipelinetestbench
+# ** Note: RESUMO: 204/204 aprovados
+#    Time: 2580 ns  Iteration: 0  Instance: /pipelinetestbench
+# Compile of Pipeline.vhd failed with 2 errors.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd failed with 3 errors.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# Compile of Simon.vhd was successful.
+# 9 compiles, 2 failed with 5 errors. 
+# Compile of Pipeline.vhd was successful.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# Compile of Simon.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(pipeline)
+# Loading work.pipelineoprt(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.pipelinectrl(rtl)
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(pipeline)
+# Loading work.pipelineoprt(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.pipelinectrl(rtl)
+add wave *
+run 100 us
+# ** Error: Vetor 1: FAIL (obtido = EDF1BE0A54D9BF51, esperado = 44C8FC20B9DFA07A)
+#    Time: 470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 2: FAIL (obtido = 01B31E519D17496D, esperado = EDF1BE0A54D9BF51)
+#    Time: 480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 3: FAIL (obtido = DB15E84A8DAFF32A, esperado = 01B31E519D17496D)
+#    Time: 490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 4: FAIL (obtido = 8B6E6BF5F479E358, esperado = DB15E84A8DAFF32A)
+#    Time: 500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 5: FAIL (obtido = 427F6524E390B7EC, esperado = 8B6E6BF5F479E358)
+#    Time: 510 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 6: FAIL (obtido = F82BEE79307C6D7B, esperado = 427F6524E390B7EC)
+#    Time: 520 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 7: FAIL (obtido = A66C3684A625BFB5, esperado = F82BEE79307C6D7B)
+#    Time: 530 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 8: FAIL (obtido = C678958A216DD31F, esperado = A66C3684A625BFB5)
+#    Time: 540 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 9: FAIL (obtido = 88F6233C6C3EACCC, esperado = C678958A216DD31F)
+#    Time: 550 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 10: FAIL (obtido = 54FD2EF826080D8D, esperado = 88F6233C6C3EACCC)
+#    Time: 560 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 11: FAIL (obtido = BE6A88A34DB1524E, esperado = 54FD2EF826080D8D)
+#    Time: 570 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 12: FAIL (obtido = 87EEA0F2B6D8E680, esperado = BE6A88A34DB1524E)
+#    Time: 580 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 13: FAIL (obtido = ED00F5F2B7F55409, esperado = 87EEA0F2B6D8E680)
+#    Time: 590 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 14: FAIL (obtido = 27FCBFEFD491EAEC, esperado = ED00F5F2B7F55409)
+#    Time: 600 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 15: FAIL (obtido = FBF247FD79DE26B1, esperado = 27FCBFEFD491EAEC)
+#    Time: 610 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 16: FAIL (obtido = 3870CA14B5C287C1, esperado = FBF247FD79DE26B1)
+#    Time: 620 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 17: FAIL (obtido = 83A5A40F2E624CBD, esperado = 3870CA14B5C287C1)
+#    Time: 630 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 18: FAIL (obtido = 06A6D2A07E1D237D, esperado = 83A5A40F2E624CBD)
+#    Time: 640 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 19: FAIL (obtido = 6D406CFD141538CD, esperado = 06A6D2A07E1D237D)
+#    Time: 650 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 20: FAIL (obtido = 99BC253F2E0EB69E, esperado = 6D406CFD141538CD)
+#    Time: 660 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 21: FAIL (obtido = 4C25CF1C6F7EE01A, esperado = 99BC253F2E0EB69E)
+#    Time: 670 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 22: FAIL (obtido = 9903B72AFCEFCDC9, esperado = 4C25CF1C6F7EE01A)
+#    Time: 680 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 23: FAIL (obtido = E1C29888CD7E31C8, esperado = 9903B72AFCEFCDC9)
+#    Time: 690 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 24: FAIL (obtido = 7793C3D61B6FCD75, esperado = E1C29888CD7E31C8)
+#    Time: 700 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 25: FAIL (obtido = 80F042BFD40BD547, esperado = 7793C3D61B6FCD75)
+#    Time: 710 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 26: FAIL (obtido = 34E5D2BA92534164, esperado = 80F042BFD40BD547)
+#    Time: 720 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 27: FAIL (obtido = E20932412085CBE3, esperado = 34E5D2BA92534164)
+#    Time: 730 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 28: FAIL (obtido = F6A8B8C3DF25A8D8, esperado = E20932412085CBE3)
+#    Time: 740 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 29: FAIL (obtido = 37D96BBD284CDE59, esperado = F6A8B8C3DF25A8D8)
+#    Time: 750 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 30: FAIL (obtido = 605EB15537C7DBAB, esperado = 37D96BBD284CDE59)
+#    Time: 760 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 31: FAIL (obtido = BD7E38E932BD7E6F, esperado = 605EB15537C7DBAB)
+#    Time: 770 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 32: FAIL (obtido = EB17CDBB0F8E7EA0, esperado = BD7E38E932BD7E6F)
+#    Time: 780 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 33: FAIL (obtido = 52FB1216C18685CD, esperado = EB17CDBB0F8E7EA0)
+#    Time: 790 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 34: FAIL (obtido = DB998A7059A67CA0, esperado = 52FB1216C18685CD)
+#    Time: 800 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 35: FAIL (obtido = 2983A771D9DB32A7, esperado = DB998A7059A67CA0)
+#    Time: 810 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 36: FAIL (obtido = 70283D4FF1A3A71E, esperado = 2983A771D9DB32A7)
+#    Time: 820 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 37: FAIL (obtido = C3AD5BF433D4116D, esperado = 70283D4FF1A3A71E)
+#    Time: 830 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 38: FAIL (obtido = 50384F2B9BE54A4C, esperado = C3AD5BF433D4116D)
+#    Time: 840 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 39: FAIL (obtido = 8C1BCEF0BF5770FD, esperado = 50384F2B9BE54A4C)
+#    Time: 850 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 40: FAIL (obtido = F2022CEBE246AB62, esperado = 8C1BCEF0BF5770FD)
+#    Time: 860 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 41: FAIL (obtido = 472A98AFA2C1A613, esperado = F2022CEBE246AB62)
+#    Time: 870 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 42: FAIL (obtido = A0C17F8DDF06E499, esperado = 472A98AFA2C1A613)
+#    Time: 880 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 43: FAIL (obtido = 63226D0F93DA01A4, esperado = A0C17F8DDF06E499)
+#    Time: 890 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 44: FAIL (obtido = BFA09BB7CD0149A8, esperado = 63226D0F93DA01A4)
+#    Time: 900 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 45: FAIL (obtido = A678113FAED0BD99, esperado = BFA09BB7CD0149A8)
+#    Time: 910 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 46: FAIL (obtido = 4D4BBC9B29EC71F4, esperado = A678113FAED0BD99)
+#    Time: 920 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 47: FAIL (obtido = B029C88A7053EB28, esperado = 4D4BBC9B29EC71F4)
+#    Time: 930 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 48: FAIL (obtido = CB800F019939A128, esperado = B029C88A7053EB28)
+#    Time: 940 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 49: FAIL (obtido = FECAA7488A08BBA0, esperado = CB800F019939A128)
+#    Time: 950 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 50: FAIL (obtido = 37736D8733FC086E, esperado = FECAA7488A08BBA0)
+#    Time: 960 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 51: FAIL (obtido = FC89EA105FF96898, esperado = 37736D8733FC086E)
+#    Time: 970 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 52: FAIL (obtido = D217DCDDD72745CA, esperado = FC89EA105FF96898)
+#    Time: 980 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 53: FAIL (obtido = C9BE10C4FABAAE33, esperado = D217DCDDD72745CA)
+#    Time: 990 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 54: FAIL (obtido = C4857BD3202C1E37, esperado = C9BE10C4FABAAE33)
+#    Time: 1 us  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 55: FAIL (obtido = D95B8DC07319D300, esperado = C4857BD3202C1E37)
+#    Time: 1010 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 56: FAIL (obtido = 4F46EE638FE3417D, esperado = D95B8DC07319D300)
+#    Time: 1020 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 57: FAIL (obtido = 834B8A7CCA42EB23, esperado = 4F46EE638FE3417D)
+#    Time: 1030 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 58: FAIL (obtido = 7F28A728073B9E12, esperado = 834B8A7CCA42EB23)
+#    Time: 1040 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 59: FAIL (obtido = 322283924EDB3CFD, esperado = 7F28A728073B9E12)
+#    Time: 1050 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 60: FAIL (obtido = 5E1B0E75BFE0CBB2, esperado = 322283924EDB3CFD)
+#    Time: 1060 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 61: FAIL (obtido = 047540920E3F8121, esperado = 5E1B0E75BFE0CBB2)
+#    Time: 1070 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 62: FAIL (obtido = 8B10916EFE063DCB, esperado = 047540920E3F8121)
+#    Time: 1080 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 63: FAIL (obtido = 52510FBB2AF751E3, esperado = 8B10916EFE063DCB)
+#    Time: 1090 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 64: FAIL (obtido = 7393EBCA43DE0C25, esperado = 52510FBB2AF751E3)
+#    Time: 1100 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 65: FAIL (obtido = 58C767C94AAC7692, esperado = 7393EBCA43DE0C25)
+#    Time: 1110 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 66: FAIL (obtido = 2BAEF9A007D2378F, esperado = 58C767C94AAC7692)
+#    Time: 1120 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 67: FAIL (obtido = 3F5899E65B585F7A, esperado = 2BAEF9A007D2378F)
+#    Time: 1130 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 68: FAIL (obtido = C132CEBA8DAB59F6, esperado = 3F5899E65B585F7A)
+#    Time: 1140 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 69: FAIL (obtido = 33BDF80FEFD73F2C, esperado = C132CEBA8DAB59F6)
+#    Time: 1150 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 70: FAIL (obtido = 6E32D5580533C698, esperado = 33BDF80FEFD73F2C)
+#    Time: 1160 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 71: FAIL (obtido = 40BB8994267833BC, esperado = 6E32D5580533C698)
+#    Time: 1170 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 72: FAIL (obtido = B29F67C6DAC77FD4, esperado = 40BB8994267833BC)
+#    Time: 1180 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 73: FAIL (obtido = 7CF41B7EDCC215A5, esperado = B29F67C6DAC77FD4)
+#    Time: 1190 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 74: FAIL (obtido = 8221FDDEFFFC39EB, esperado = 7CF41B7EDCC215A5)
+#    Time: 1200 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 75: FAIL (obtido = A9FFEA49355F4E6B, esperado = 8221FDDEFFFC39EB)
+#    Time: 1210 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 76: FAIL (obtido = C09410FFF07C2B2D, esperado = A9FFEA49355F4E6B)
+#    Time: 1220 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 77: FAIL (obtido = 96ED08E9BC11E96F, esperado = C09410FFF07C2B2D)
+#    Time: 1230 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 78: FAIL (obtido = E73775C1B6EF7391, esperado = 96ED08E9BC11E96F)
+#    Time: 1240 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 79: FAIL (obtido = A0FD456A6A0CDB7E, esperado = E73775C1B6EF7391)
+#    Time: 1250 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 80: FAIL (obtido = 46F85A773BB01E3C, esperado = A0FD456A6A0CDB7E)
+#    Time: 1260 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 81: FAIL (obtido = 5ABC117DF4F54EDB, esperado = 46F85A773BB01E3C)
+#    Time: 1270 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 82: FAIL (obtido = 155C81B5578FFD20, esperado = 5ABC117DF4F54EDB)
+#    Time: 1280 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 83: FAIL (obtido = BF0F42B4CEC2BA3A, esperado = 155C81B5578FFD20)
+#    Time: 1290 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 84: FAIL (obtido = 8085E8FC8921F2A2, esperado = BF0F42B4CEC2BA3A)
+#    Time: 1300 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 85: FAIL (obtido = 560B7978209C1860, esperado = 8085E8FC8921F2A2)
+#    Time: 1310 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 86: FAIL (obtido = 0269F51B21CDFCFA, esperado = 560B7978209C1860)
+#    Time: 1320 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 87: FAIL (obtido = 62A686DF6EB09DFF, esperado = 0269F51B21CDFCFA)
+#    Time: 1330 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 88: FAIL (obtido = 69899BDD32C5A40C, esperado = 62A686DF6EB09DFF)
+#    Time: 1340 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 89: FAIL (obtido = 882DD6980C36521E, esperado = 69899BDD32C5A40C)
+#    Time: 1350 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 90: FAIL (obtido = 540E00C4C791826F, esperado = 882DD6980C36521E)
+#    Time: 1360 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 91: FAIL (obtido = 4F1AF753A6E7E44B, esperado = 540E00C4C791826F)
+#    Time: 1370 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 92: FAIL (obtido = 622BE8C206C217CC, esperado = 4F1AF753A6E7E44B)
+#    Time: 1380 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 93: FAIL (obtido = 32A3801C73F9BEF9, esperado = 622BE8C206C217CC)
+#    Time: 1390 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 94: FAIL (obtido = 3CA3992AF0CE6CF6, esperado = 32A3801C73F9BEF9)
+#    Time: 1400 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 95: FAIL (obtido = 17AA2355348D7FD9, esperado = 3CA3992AF0CE6CF6)
+#    Time: 1410 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 96: FAIL (obtido = 821ACA5C2F600179, esperado = 17AA2355348D7FD9)
+#    Time: 1420 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 97: FAIL (obtido = 69A0E3A72344E55C, esperado = 821ACA5C2F600179)
+#    Time: 1430 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 98: FAIL (obtido = 87FE368EB941045D, esperado = 69A0E3A72344E55C)
+#    Time: 1440 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 99: FAIL (obtido = 59D9B8A5B0469594, esperado = 87FE368EB941045D)
+#    Time: 1450 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 100: FAIL (obtido = 7EC33395C98468B7, esperado = 59D9B8A5B0469594)
+#    Time: 1460 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 101: FAIL (obtido = 8F2A837747F147C8, esperado = 7EC33395C98468B7)
+#    Time: 1470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 102: FAIL (obtido = 8783C49D5885661C, esperado = 8F2A837747F147C8)
+#    Time: 1480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 103: FAIL (obtido = 3BC33AF35FEB5FE7, esperado = 8783C49D5885661C)
+#    Time: 1490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 104: FAIL (obtido = 92D77894AEBAEBE4, esperado = 3BC33AF35FEB5FE7)
+#    Time: 1500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 105: FAIL (obtido = FCD6238E0999196A, esperado = 92D77894AEBAEBE4)
+#    Time: 1510 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 106: FAIL (obtido = 8D0101488394B8F4, esperado = FCD6238E0999196A)
+#    Time: 1520 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 107: FAIL (obtido = ED5D67944EEE4865, esperado = 8D0101488394B8F4)
+#    Time: 1530 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 108: FAIL (obtido = 76368B2A2BDCAD1B, esperado = ED5D67944EEE4865)
+#    Time: 1540 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 109: FAIL (obtido = F14437480AACB084, esperado = 76368B2A2BDCAD1B)
+#    Time: 1550 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 110: FAIL (obtido = 9171A88D4EF0219B, esperado = F14437480AACB084)
+#    Time: 1560 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 111: FAIL (obtido = D45BBFF801A6D82B, esperado = 9171A88D4EF0219B)
+#    Time: 1570 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 112: FAIL (obtido = B85453B5AC585D01, esperado = D45BBFF801A6D82B)
+#    Time: 1580 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 113: FAIL (obtido = 96B92E75B79510F2, esperado = B85453B5AC585D01)
+#    Time: 1590 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 114: FAIL (obtido = 478D27D4E345F13A, esperado = 96B92E75B79510F2)
+#    Time: 1600 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 115: FAIL (obtido = 40987F32E4E2CE09, esperado = 478D27D4E345F13A)
+#    Time: 1610 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 116: FAIL (obtido = 19D3377BAC1A82EE, esperado = 40987F32E4E2CE09)
+#    Time: 1620 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 117: FAIL (obtido = 75C28B79F860DF50, esperado = 19D3377BAC1A82EE)
+#    Time: 1630 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 118: FAIL (obtido = AB995FC529E131F9, esperado = 75C28B79F860DF50)
+#    Time: 1640 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 119: FAIL (obtido = 1B11E989D32C9062, esperado = AB995FC529E131F9)
+#    Time: 1650 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 120: FAIL (obtido = 88127D2793BD61A8, esperado = 1B11E989D32C9062)
+#    Time: 1660 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 121: FAIL (obtido = 0513ED17B6815CAA, esperado = 88127D2793BD61A8)
+#    Time: 1670 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 122: FAIL (obtido = CD27335AC8F821EB, esperado = 0513ED17B6815CAA)
+#    Time: 1680 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 123: FAIL (obtido = 7061C865840F75D6, esperado = CD27335AC8F821EB)
+#    Time: 1690 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 124: FAIL (obtido = 533AD9BCA08F384C, esperado = 7061C865840F75D6)
+#    Time: 1700 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 125: FAIL (obtido = 273F1D307E3B9C9B, esperado = 533AD9BCA08F384C)
+#    Time: 1710 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 126: FAIL (obtido = 5FFECB820832280A, esperado = 273F1D307E3B9C9B)
+#    Time: 1720 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 127: FAIL (obtido = A44A1B8FBEAF2566, esperado = 5FFECB820832280A)
+#    Time: 1730 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 128: FAIL (obtido = 4EA50FE7E2A78425, esperado = A44A1B8FBEAF2566)
+#    Time: 1740 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 129: FAIL (obtido = 3F23637E507E9740, esperado = 4EA50FE7E2A78425)
+#    Time: 1750 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 130: FAIL (obtido = 19F23EF984545599, esperado = 3F23637E507E9740)
+#    Time: 1760 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 131: FAIL (obtido = 2C1EFEA0598545AB, esperado = 19F23EF984545599)
+#    Time: 1770 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 132: FAIL (obtido = 4058F323ABBC844A, esperado = 2C1EFEA0598545AB)
+#    Time: 1780 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 133: FAIL (obtido = 4898A49E8ED2AC14, esperado = 4058F323ABBC844A)
+#    Time: 1790 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 134: FAIL (obtido = 29D41491C74F4E71, esperado = 4898A49E8ED2AC14)
+#    Time: 1800 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 135: FAIL (obtido = 1D842418C2004CD2, esperado = 29D41491C74F4E71)
+#    Time: 1810 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 136: FAIL (obtido = DFFB4CF943C018C0, esperado = 1D842418C2004CD2)
+#    Time: 1820 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 137: FAIL (obtido = 2F24AE76009F3BD9, esperado = DFFB4CF943C018C0)
+#    Time: 1830 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 138: FAIL (obtido = 8123B0476F84876B, esperado = 2F24AE76009F3BD9)
+#    Time: 1840 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 139: FAIL (obtido = FEDBA3073E6FF8E5, esperado = 8123B0476F84876B)
+#    Time: 1850 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 140: FAIL (obtido = 76FB716839DDC0A8, esperado = FEDBA3073E6FF8E5)
+#    Time: 1860 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 141: FAIL (obtido = 46EDCFC1EA687EAB, esperado = 76FB716839DDC0A8)
+#    Time: 1870 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 142: FAIL (obtido = F473867E9D142B77, esperado = 46EDCFC1EA687EAB)
+#    Time: 1880 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 143: FAIL (obtido = 2D861D5134163CEA, esperado = F473867E9D142B77)
+#    Time: 1890 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 144: FAIL (obtido = D9D168E74B35C1C5, esperado = 2D861D5134163CEA)
+#    Time: 1900 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 145: FAIL (obtido = 07F32207A959DACA, esperado = D9D168E74B35C1C5)
+#    Time: 1910 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 146: FAIL (obtido = DD41400DE89FFEC0, esperado = 07F32207A959DACA)
+#    Time: 1920 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 147: FAIL (obtido = 8A968ACE56349948, esperado = DD41400DE89FFEC0)
+#    Time: 1930 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 148: FAIL (obtido = 149B399BA04E8BAE, esperado = 8A968ACE56349948)
+#    Time: 1940 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 149: FAIL (obtido = 5B1CACEE511FDCED, esperado = 149B399BA04E8BAE)
+#    Time: 1950 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 150: FAIL (obtido = F52836B97984A077, esperado = 5B1CACEE511FDCED)
+#    Time: 1960 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 151: FAIL (obtido = 096B15B8A5FE37C0, esperado = F52836B97984A077)
+#    Time: 1970 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 152: FAIL (obtido = E4A0455825413EC3, esperado = 096B15B8A5FE37C0)
+#    Time: 1980 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 153: FAIL (obtido = C8D0E58F9F5694A4, esperado = E4A0455825413EC3)
+#    Time: 1990 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 154: FAIL (obtido = 21B93CD021213AF0, esperado = C8D0E58F9F5694A4)
+#    Time: 2 us  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 155: FAIL (obtido = 75F68888E3F59204, esperado = 21B93CD021213AF0)
+#    Time: 2010 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 156: FAIL (obtido = 36E3DCCE8C46B57F, esperado = 75F68888E3F59204)
+#    Time: 2020 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 157: FAIL (obtido = 1EF9D9B93B09FCA6, esperado = 36E3DCCE8C46B57F)
+#    Time: 2030 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 158: FAIL (obtido = F730061DB24BB38C, esperado = 1EF9D9B93B09FCA6)
+#    Time: 2040 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 159: FAIL (obtido = B79535A3DEAA1722, esperado = F730061DB24BB38C)
+#    Time: 2050 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 160: FAIL (obtido = 496483321FE56DB6, esperado = B79535A3DEAA1722)
+#    Time: 2060 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 161: FAIL (obtido = 4F10E3A09E1B0519, esperado = 496483321FE56DB6)
+#    Time: 2070 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 162: FAIL (obtido = 2C974676CDD97957, esperado = 4F10E3A09E1B0519)
+#    Time: 2080 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 163: FAIL (obtido = 88B256A5ECDE9C00, esperado = 2C974676CDD97957)
+#    Time: 2090 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 164: FAIL (obtido = E186FBA4A84E2896, esperado = 88B256A5ECDE9C00)
+#    Time: 2100 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 165: FAIL (obtido = 67A518AEBD0D20FB, esperado = E186FBA4A84E2896)
+#    Time: 2110 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 166: FAIL (obtido = 67D9DE414682C1B7, esperado = 67A518AEBD0D20FB)
+#    Time: 2120 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 167: FAIL (obtido = DA37BBF8FEC4D14E, esperado = 67D9DE414682C1B7)
+#    Time: 2130 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 168: FAIL (obtido = B8DAD2C5A66956B9, esperado = DA37BBF8FEC4D14E)
+#    Time: 2140 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 169: FAIL (obtido = 18F0B9B6FD4C51B1, esperado = B8DAD2C5A66956B9)
+#    Time: 2150 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 170: FAIL (obtido = D8F9480E91467F85, esperado = 18F0B9B6FD4C51B1)
+#    Time: 2160 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 171: FAIL (obtido = 4E4BFBBFBDEE941B, esperado = D8F9480E91467F85)
+#    Time: 2170 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 172: FAIL (obtido = 8DE31627679EE7C0, esperado = 4E4BFBBFBDEE941B)
+#    Time: 2180 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 173: FAIL (obtido = DE2A435EFAC70069, esperado = 8DE31627679EE7C0)
+#    Time: 2190 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 174: FAIL (obtido = FE1C5C24554156FE, esperado = DE2A435EFAC70069)
+#    Time: 2200 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 175: FAIL (obtido = 562AFB7EAA5FAADF, esperado = FE1C5C24554156FE)
+#    Time: 2210 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 176: FAIL (obtido = 95E0157293D263B6, esperado = 562AFB7EAA5FAADF)
+#    Time: 2220 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 177: FAIL (obtido = 0FEC24D944E2FC15, esperado = 95E0157293D263B6)
+#    Time: 2230 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 178: FAIL (obtido = E667FD62FDF75134, esperado = 0FEC24D944E2FC15)
+#    Time: 2240 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 179: FAIL (obtido = 92480782FF243BD7, esperado = E667FD62FDF75134)
+#    Time: 2250 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 180: FAIL (obtido = D364A42A21898312, esperado = 92480782FF243BD7)
+#    Time: 2260 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 181: FAIL (obtido = 9BB7B0261F330CB2, esperado = D364A42A21898312)
+#    Time: 2270 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 182: FAIL (obtido = 53C37C9C8F61232E, esperado = 9BB7B0261F330CB2)
+#    Time: 2280 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 183: FAIL (obtido = 3EBCFEC977447044, esperado = 53C37C9C8F61232E)
+#    Time: 2290 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 184: FAIL (obtido = 4584C5871AA4016F, esperado = 3EBCFEC977447044)
+#    Time: 2300 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 185: FAIL (obtido = C48DA79F154C91DA, esperado = 4584C5871AA4016F)
+#    Time: 2310 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 186: FAIL (obtido = 01A937C873C0244D, esperado = C48DA79F154C91DA)
+#    Time: 2320 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 187: FAIL (obtido = BFE5E552F0E3A704, esperado = 01A937C873C0244D)
+#    Time: 2330 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 188: FAIL (obtido = EB6A963F0A73B46F, esperado = BFE5E552F0E3A704)
+#    Time: 2340 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 189: FAIL (obtido = ACBCA5215B2E4336, esperado = EB6A963F0A73B46F)
+#    Time: 2350 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 190: FAIL (obtido = 2229683FBB33355D, esperado = ACBCA5215B2E4336)
+#    Time: 2360 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 191: FAIL (obtido = 1BFBE10B8DB2F65A, esperado = 2229683FBB33355D)
+#    Time: 2370 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 192: FAIL (obtido = BDCCC1FDE406C73C, esperado = 1BFBE10B8DB2F65A)
+#    Time: 2380 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 193: FAIL (obtido = FE7E4388F4B025CA, esperado = BDCCC1FDE406C73C)
+#    Time: 2390 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 194: FAIL (obtido = 60CE12B4C4F6CD0E, esperado = FE7E4388F4B025CA)
+#    Time: 2400 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 195: FAIL (obtido = 5CD52DC3CF97B749, esperado = 60CE12B4C4F6CD0E)
+#    Time: 2410 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 196: FAIL (obtido = CCFD1E86FFD3BBD8, esperado = 5CD52DC3CF97B749)
+#    Time: 2420 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 197: FAIL (obtido = F22BFAABD6CAC779, esperado = CCFD1E86FFD3BBD8)
+#    Time: 2430 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 198: FAIL (obtido = BA5F05522A4797EF, esperado = F22BFAABD6CAC779)
+#    Time: 2440 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 199: FAIL (obtido = 5E80E931A5EDE283, esperado = BA5F05522A4797EF)
+#    Time: 2450 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 200: FAIL (obtido = B0E87EC1C6ED31A2, esperado = 5E80E931A5EDE283)
+#    Time: 2460 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 201: FAIL (obtido = E7F15B351EB25F03, esperado = B0E87EC1C6ED31A2)
+#    Time: 2470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 202: FAIL (obtido = F4B8D0D703F71E56, esperado = E7F15B351EB25F03)
+#    Time: 2480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 203: FAIL (obtido = 07F005F218C126FD, esperado = F4B8D0D703F71E56)
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Error: Vetor 204: FAIL (obtido = 2B6388C41B15A24A, esperado = 07F005F218C126FD)
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ==========================================
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ARQUITETURA: Pipeline (44 estagios)
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: LATENCIA INICIAL: 44 ciclos
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: VAZAO (THROUGHPUT): 1 bloco/ciclo
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: TOTAL DE CICLOS (204 vetores): 248
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: TEMPO TOTAL DE SIMULACAO: 2480000 ps
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: RESUMO: 0/204 aprovados
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ==========================================
+#    Time: 2500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Failure: FALHA NA VALIDACAO DA ARQUITETURA PIPELINE!
+#    Time: 2500 ns  Iteration: 1  Process: /pipelinetestbench/stim_proc File: C:/Users/Willian_AC/Desktop/SIMON-64-128/source/testbench/PipelineTestbench.vhd
+# Break in Process stim_proc at C:/Users/Willian_AC/Desktop/SIMON-64-128/source/testbench/PipelineTestbench.vhd line 141
+# Compile of Pipeline.vhd was successful.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# Compile of Simon.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+# Compile of Pipeline.vhd was successful.
+# Compile of PipelineCtrl.vhd was successful.
+# Compile of PipelineOprt.vhd was successful.
+# Compile of PipelineTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# Compile of Simon.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(pipeline)
+# Loading work.pipelineoprt(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.pipelinectrl(rtl)
+vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench
+# vsim -L C:/Users/Willian_AC/Desktop/SIMON-64-128/source/architecture/pipeline/modelsim/work/pipelinetestbench work.pipelinetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.pipelinetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(pipeline)
+# Loading work.pipelineoprt(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.pipelinectrl(rtl)
+add wave *
+run 100 us
+# ** Note: Vetor 1: PASS
+#    Time: 460 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 2: PASS
+#    Time: 470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 3: PASS
+#    Time: 480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 4: PASS
+#    Time: 490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 5: PASS
+#    Time: 500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 6: PASS
+#    Time: 510 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 7: PASS
+#    Time: 520 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 8: PASS
+#    Time: 530 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 9: PASS
+#    Time: 540 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 10: PASS
+#    Time: 550 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 11: PASS
+#    Time: 560 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 12: PASS
+#    Time: 570 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 13: PASS
+#    Time: 580 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 14: PASS
+#    Time: 590 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 15: PASS
+#    Time: 600 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 16: PASS
+#    Time: 610 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 17: PASS
+#    Time: 620 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 18: PASS
+#    Time: 630 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 19: PASS
+#    Time: 640 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 20: PASS
+#    Time: 650 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 21: PASS
+#    Time: 660 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 22: PASS
+#    Time: 670 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 23: PASS
+#    Time: 680 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 24: PASS
+#    Time: 690 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 25: PASS
+#    Time: 700 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 26: PASS
+#    Time: 710 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 27: PASS
+#    Time: 720 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 28: PASS
+#    Time: 730 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 29: PASS
+#    Time: 740 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 30: PASS
+#    Time: 750 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 31: PASS
+#    Time: 760 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 32: PASS
+#    Time: 770 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 33: PASS
+#    Time: 780 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 34: PASS
+#    Time: 790 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 35: PASS
+#    Time: 800 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 36: PASS
+#    Time: 810 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 37: PASS
+#    Time: 820 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 38: PASS
+#    Time: 830 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 39: PASS
+#    Time: 840 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 40: PASS
+#    Time: 850 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 41: PASS
+#    Time: 860 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 42: PASS
+#    Time: 870 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 43: PASS
+#    Time: 880 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 44: PASS
+#    Time: 890 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 45: PASS
+#    Time: 900 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 46: PASS
+#    Time: 910 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 47: PASS
+#    Time: 920 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 48: PASS
+#    Time: 930 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 49: PASS
+#    Time: 940 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 50: PASS
+#    Time: 950 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 51: PASS
+#    Time: 960 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 52: PASS
+#    Time: 970 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 53: PASS
+#    Time: 980 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 54: PASS
+#    Time: 990 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 55: PASS
+#    Time: 1 us  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 56: PASS
+#    Time: 1010 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 57: PASS
+#    Time: 1020 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 58: PASS
+#    Time: 1030 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 59: PASS
+#    Time: 1040 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 60: PASS
+#    Time: 1050 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 61: PASS
+#    Time: 1060 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 62: PASS
+#    Time: 1070 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 63: PASS
+#    Time: 1080 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 64: PASS
+#    Time: 1090 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 65: PASS
+#    Time: 1100 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 66: PASS
+#    Time: 1110 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 67: PASS
+#    Time: 1120 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 68: PASS
+#    Time: 1130 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 69: PASS
+#    Time: 1140 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 70: PASS
+#    Time: 1150 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 71: PASS
+#    Time: 1160 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 72: PASS
+#    Time: 1170 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 73: PASS
+#    Time: 1180 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 74: PASS
+#    Time: 1190 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 75: PASS
+#    Time: 1200 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 76: PASS
+#    Time: 1210 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 77: PASS
+#    Time: 1220 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 78: PASS
+#    Time: 1230 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 79: PASS
+#    Time: 1240 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 80: PASS
+#    Time: 1250 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 81: PASS
+#    Time: 1260 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 82: PASS
+#    Time: 1270 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 83: PASS
+#    Time: 1280 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 84: PASS
+#    Time: 1290 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 85: PASS
+#    Time: 1300 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 86: PASS
+#    Time: 1310 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 87: PASS
+#    Time: 1320 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 88: PASS
+#    Time: 1330 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 89: PASS
+#    Time: 1340 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 90: PASS
+#    Time: 1350 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 91: PASS
+#    Time: 1360 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 92: PASS
+#    Time: 1370 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 93: PASS
+#    Time: 1380 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 94: PASS
+#    Time: 1390 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 95: PASS
+#    Time: 1400 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 96: PASS
+#    Time: 1410 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 97: PASS
+#    Time: 1420 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 98: PASS
+#    Time: 1430 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 99: PASS
+#    Time: 1440 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 100: PASS
+#    Time: 1450 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 101: PASS
+#    Time: 1460 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 102: PASS
+#    Time: 1470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 103: PASS
+#    Time: 1480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 104: PASS
+#    Time: 1490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 105: PASS
+#    Time: 1500 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 106: PASS
+#    Time: 1510 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 107: PASS
+#    Time: 1520 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 108: PASS
+#    Time: 1530 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 109: PASS
+#    Time: 1540 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 110: PASS
+#    Time: 1550 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 111: PASS
+#    Time: 1560 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 112: PASS
+#    Time: 1570 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 113: PASS
+#    Time: 1580 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 114: PASS
+#    Time: 1590 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 115: PASS
+#    Time: 1600 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 116: PASS
+#    Time: 1610 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 117: PASS
+#    Time: 1620 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 118: PASS
+#    Time: 1630 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 119: PASS
+#    Time: 1640 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 120: PASS
+#    Time: 1650 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 121: PASS
+#    Time: 1660 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 122: PASS
+#    Time: 1670 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 123: PASS
+#    Time: 1680 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 124: PASS
+#    Time: 1690 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 125: PASS
+#    Time: 1700 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 126: PASS
+#    Time: 1710 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 127: PASS
+#    Time: 1720 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 128: PASS
+#    Time: 1730 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 129: PASS
+#    Time: 1740 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 130: PASS
+#    Time: 1750 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 131: PASS
+#    Time: 1760 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 132: PASS
+#    Time: 1770 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 133: PASS
+#    Time: 1780 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 134: PASS
+#    Time: 1790 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 135: PASS
+#    Time: 1800 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 136: PASS
+#    Time: 1810 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 137: PASS
+#    Time: 1820 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 138: PASS
+#    Time: 1830 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 139: PASS
+#    Time: 1840 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 140: PASS
+#    Time: 1850 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 141: PASS
+#    Time: 1860 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 142: PASS
+#    Time: 1870 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 143: PASS
+#    Time: 1880 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 144: PASS
+#    Time: 1890 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 145: PASS
+#    Time: 1900 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 146: PASS
+#    Time: 1910 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 147: PASS
+#    Time: 1920 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 148: PASS
+#    Time: 1930 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 149: PASS
+#    Time: 1940 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 150: PASS
+#    Time: 1950 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 151: PASS
+#    Time: 1960 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 152: PASS
+#    Time: 1970 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 153: PASS
+#    Time: 1980 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 154: PASS
+#    Time: 1990 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 155: PASS
+#    Time: 2 us  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 156: PASS
+#    Time: 2010 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 157: PASS
+#    Time: 2020 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 158: PASS
+#    Time: 2030 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 159: PASS
+#    Time: 2040 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 160: PASS
+#    Time: 2050 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 161: PASS
+#    Time: 2060 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 162: PASS
+#    Time: 2070 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 163: PASS
+#    Time: 2080 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 164: PASS
+#    Time: 2090 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 165: PASS
+#    Time: 2100 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 166: PASS
+#    Time: 2110 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 167: PASS
+#    Time: 2120 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 168: PASS
+#    Time: 2130 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 169: PASS
+#    Time: 2140 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 170: PASS
+#    Time: 2150 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 171: PASS
+#    Time: 2160 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 172: PASS
+#    Time: 2170 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 173: PASS
+#    Time: 2180 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 174: PASS
+#    Time: 2190 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 175: PASS
+#    Time: 2200 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 176: PASS
+#    Time: 2210 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 177: PASS
+#    Time: 2220 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 178: PASS
+#    Time: 2230 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 179: PASS
+#    Time: 2240 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 180: PASS
+#    Time: 2250 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 181: PASS
+#    Time: 2260 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 182: PASS
+#    Time: 2270 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 183: PASS
+#    Time: 2280 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 184: PASS
+#    Time: 2290 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 185: PASS
+#    Time: 2300 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 186: PASS
+#    Time: 2310 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 187: PASS
+#    Time: 2320 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 188: PASS
+#    Time: 2330 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 189: PASS
+#    Time: 2340 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 190: PASS
+#    Time: 2350 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 191: PASS
+#    Time: 2360 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 192: PASS
+#    Time: 2370 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 193: PASS
+#    Time: 2380 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 194: PASS
+#    Time: 2390 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 195: PASS
+#    Time: 2400 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 196: PASS
+#    Time: 2410 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 197: PASS
+#    Time: 2420 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 198: PASS
+#    Time: 2430 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 199: PASS
+#    Time: 2440 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 200: PASS
+#    Time: 2450 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 201: PASS
+#    Time: 2460 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 202: PASS
+#    Time: 2470 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 203: PASS
+#    Time: 2480 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: Vetor 204: PASS
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ==========================================
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ARQUITETURA: Pipeline (44 estagios)
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: LATENCIA INICIAL: 43 ciclos
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: VAZAO (THROUGHPUT): 1 bloco/ciclo
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: TOTAL DE CICLOS (204 vetores): 247
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: TEMPO TOTAL DE SIMULACAO: 2470000 ps
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: RESUMO: 204/204 aprovados
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+# ** Note: ==========================================
+#    Time: 2490 ns  Iteration: 1  Instance: /pipelinetestbench
+
+

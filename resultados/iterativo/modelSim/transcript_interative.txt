@@ -1,0 +1,960 @@
+# Reading C:/altera/13.0/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project iterative
+# reading C:\altera\13.0\modelsim_ase\win32aloem/../modelsim.ini
+# Loading project iterative
+# Compile of Iterative.vhd was successful.
+# Compile of IterativeCtrl.vhd was successful.
+# Compile of IterativeOprt.vhd was successful.
+# Compile of Simon.vhd was successful.
+# Compile of IterativeTestbench.vhd failed with 9 errors.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 9 compiles, 1 failed with 9 errors. 
+# Compile of Iterative.vhd was successful.
+# Compile of IterativeCtrl.vhd was successful.
+# Compile of IterativeOprt.vhd was successful.
+# Compile of Simon.vhd was successful.
+# Compile of IterativeTestbench.vhd failed with 9 errors.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 9 compiles, 1 failed with 9 errors. 
+# Compile of Iterative.vhd was successful.
+# Compile of IterativeCtrl.vhd was successful.
+# Compile of IterativeOprt.vhd was successful.
+# Compile of Simon.vhd was successful.
+# Compile of IterativeTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+vsim -gui work.iterativetestbench
+# vsim -gui work.iterativetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.iterativetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(iterative)
+# Loading work.iterativeoprt(rtl)
+# Loading work.rounder(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.iterativectrl(rtl)
+add wave *
+run 100 us
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /iterativetestbench/DUT/oprt/round/next_round_key
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /iterativetestbench/DUT/oprt/rounder
+# ** Error: Vetor 1: FAIL (obtido = 0000000000000000, esperado = 44C8FC20B9DFA07A)
+#    Time: 450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 2: FAIL (obtido = 0000000000000000, esperado = EDF1BE0A54D9BF51)
+#    Time: 900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 3: FAIL (obtido = 0000000000000000, esperado = 01B31E519D17496D)
+#    Time: 1350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 4: FAIL (obtido = 0000000000000000, esperado = DB15E84A8DAFF32A)
+#    Time: 1800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 5: FAIL (obtido = 0000000000000000, esperado = 8B6E6BF5F479E358)
+#    Time: 2250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 6: FAIL (obtido = 0000000000000000, esperado = 427F6524E390B7EC)
+#    Time: 2700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 7: FAIL (obtido = 0000000000000000, esperado = F82BEE79307C6D7B)
+#    Time: 3150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 8: FAIL (obtido = 0000000000000000, esperado = A66C3684A625BFB5)
+#    Time: 3600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 9: FAIL (obtido = 0000000000000000, esperado = C678958A216DD31F)
+#    Time: 4050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 10: FAIL (obtido = 0000000000000000, esperado = 88F6233C6C3EACCC)
+#    Time: 4500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 11: FAIL (obtido = 0000000000000000, esperado = 54FD2EF826080D8D)
+#    Time: 4950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 12: FAIL (obtido = 0000000000000000, esperado = BE6A88A34DB1524E)
+#    Time: 5400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 13: FAIL (obtido = 0000000000000000, esperado = 87EEA0F2B6D8E680)
+#    Time: 5850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 14: FAIL (obtido = 0000000000000000, esperado = ED00F5F2B7F55409)
+#    Time: 6300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 15: FAIL (obtido = 0000000000000000, esperado = 27FCBFEFD491EAEC)
+#    Time: 6750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 16: FAIL (obtido = 0000000000000000, esperado = FBF247FD79DE26B1)
+#    Time: 7200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 17: FAIL (obtido = 0000000000000000, esperado = 3870CA14B5C287C1)
+#    Time: 7650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 18: FAIL (obtido = 0000000000000000, esperado = 83A5A40F2E624CBD)
+#    Time: 8100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 19: FAIL (obtido = 0000000000000000, esperado = 06A6D2A07E1D237D)
+#    Time: 8550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 20: FAIL (obtido = 0000000000000000, esperado = 6D406CFD141538CD)
+#    Time: 9 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 21: FAIL (obtido = 0000000000000000, esperado = 99BC253F2E0EB69E)
+#    Time: 9450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 22: FAIL (obtido = 0000000000000000, esperado = 4C25CF1C6F7EE01A)
+#    Time: 9900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 23: FAIL (obtido = 0000000000000000, esperado = 9903B72AFCEFCDC9)
+#    Time: 10350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 24: FAIL (obtido = 0000000000000000, esperado = E1C29888CD7E31C8)
+#    Time: 10800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 25: FAIL (obtido = 0000000000000000, esperado = 7793C3D61B6FCD75)
+#    Time: 11250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 26: FAIL (obtido = 0000000000000000, esperado = 80F042BFD40BD547)
+#    Time: 11700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 27: FAIL (obtido = 0000000000000000, esperado = 34E5D2BA92534164)
+#    Time: 12150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 28: FAIL (obtido = 0000000000000000, esperado = E20932412085CBE3)
+#    Time: 12600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 29: FAIL (obtido = 0000000000000000, esperado = F6A8B8C3DF25A8D8)
+#    Time: 13050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 30: FAIL (obtido = 0000000000000000, esperado = 37D96BBD284CDE59)
+#    Time: 13500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 31: FAIL (obtido = 0000000000000000, esperado = 605EB15537C7DBAB)
+#    Time: 13950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 32: FAIL (obtido = 0000000000000000, esperado = BD7E38E932BD7E6F)
+#    Time: 14400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 33: FAIL (obtido = 0000000000000000, esperado = EB17CDBB0F8E7EA0)
+#    Time: 14850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 34: FAIL (obtido = 0000000000000000, esperado = 52FB1216C18685CD)
+#    Time: 15300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 35: FAIL (obtido = 0000000000000000, esperado = DB998A7059A67CA0)
+#    Time: 15750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 36: FAIL (obtido = 0000000000000000, esperado = 2983A771D9DB32A7)
+#    Time: 16200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 37: FAIL (obtido = 0000000000000000, esperado = 70283D4FF1A3A71E)
+#    Time: 16650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 38: FAIL (obtido = 0000000000000000, esperado = C3AD5BF433D4116D)
+#    Time: 17100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 39: FAIL (obtido = 0000000000000000, esperado = 50384F2B9BE54A4C)
+#    Time: 17550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 40: FAIL (obtido = 0000000000000000, esperado = 8C1BCEF0BF5770FD)
+#    Time: 18 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 41: FAIL (obtido = 0000000000000000, esperado = F2022CEBE246AB62)
+#    Time: 18450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 42: FAIL (obtido = 0000000000000000, esperado = 472A98AFA2C1A613)
+#    Time: 18900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 43: FAIL (obtido = 0000000000000000, esperado = A0C17F8DDF06E499)
+#    Time: 19350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 44: FAIL (obtido = 0000000000000000, esperado = 63226D0F93DA01A4)
+#    Time: 19800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 45: FAIL (obtido = 0000000000000000, esperado = BFA09BB7CD0149A8)
+#    Time: 20250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 46: FAIL (obtido = 0000000000000000, esperado = A678113FAED0BD99)
+#    Time: 20700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 47: FAIL (obtido = 0000000000000000, esperado = 4D4BBC9B29EC71F4)
+#    Time: 21150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 48: FAIL (obtido = 0000000000000000, esperado = B029C88A7053EB28)
+#    Time: 21600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 49: FAIL (obtido = 0000000000000000, esperado = CB800F019939A128)
+#    Time: 22050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 50: FAIL (obtido = 0000000000000000, esperado = FECAA7488A08BBA0)
+#    Time: 22500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 51: FAIL (obtido = 0000000000000000, esperado = 37736D8733FC086E)
+#    Time: 22950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 52: FAIL (obtido = 0000000000000000, esperado = FC89EA105FF96898)
+#    Time: 23400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 53: FAIL (obtido = 0000000000000000, esperado = D217DCDDD72745CA)
+#    Time: 23850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 54: FAIL (obtido = 0000000000000000, esperado = C9BE10C4FABAAE33)
+#    Time: 24300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 55: FAIL (obtido = 0000000000000000, esperado = C4857BD3202C1E37)
+#    Time: 24750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 56: FAIL (obtido = 0000000000000000, esperado = D95B8DC07319D300)
+#    Time: 25200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 57: FAIL (obtido = 0000000000000000, esperado = 4F46EE638FE3417D)
+#    Time: 25650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 58: FAIL (obtido = 0000000000000000, esperado = 834B8A7CCA42EB23)
+#    Time: 26100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 59: FAIL (obtido = 0000000000000000, esperado = 7F28A728073B9E12)
+#    Time: 26550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 60: FAIL (obtido = 0000000000000000, esperado = 322283924EDB3CFD)
+#    Time: 27 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 61: FAIL (obtido = 0000000000000000, esperado = 5E1B0E75BFE0CBB2)
+#    Time: 27450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 62: FAIL (obtido = 0000000000000000, esperado = 047540920E3F8121)
+#    Time: 27900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 63: FAIL (obtido = 0000000000000000, esperado = 8B10916EFE063DCB)
+#    Time: 28350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 64: FAIL (obtido = 0000000000000000, esperado = 52510FBB2AF751E3)
+#    Time: 28800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 65: FAIL (obtido = 0000000000000000, esperado = 7393EBCA43DE0C25)
+#    Time: 29250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 66: FAIL (obtido = 0000000000000000, esperado = 58C767C94AAC7692)
+#    Time: 29700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 67: FAIL (obtido = 0000000000000000, esperado = 2BAEF9A007D2378F)
+#    Time: 30150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 68: FAIL (obtido = 0000000000000000, esperado = 3F5899E65B585F7A)
+#    Time: 30600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 69: FAIL (obtido = 0000000000000000, esperado = C132CEBA8DAB59F6)
+#    Time: 31050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 70: FAIL (obtido = 0000000000000000, esperado = 33BDF80FEFD73F2C)
+#    Time: 31500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 71: FAIL (obtido = 0000000000000000, esperado = 6E32D5580533C698)
+#    Time: 31950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 72: FAIL (obtido = 0000000000000000, esperado = 40BB8994267833BC)
+#    Time: 32400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 73: FAIL (obtido = 0000000000000000, esperado = B29F67C6DAC77FD4)
+#    Time: 32850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 74: FAIL (obtido = 0000000000000000, esperado = 7CF41B7EDCC215A5)
+#    Time: 33300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 75: FAIL (obtido = 0000000000000000, esperado = 8221FDDEFFFC39EB)
+#    Time: 33750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 76: FAIL (obtido = 0000000000000000, esperado = A9FFEA49355F4E6B)
+#    Time: 34200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 77: FAIL (obtido = 0000000000000000, esperado = C09410FFF07C2B2D)
+#    Time: 34650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 78: FAIL (obtido = 0000000000000000, esperado = 96ED08E9BC11E96F)
+#    Time: 35100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 79: FAIL (obtido = 0000000000000000, esperado = E73775C1B6EF7391)
+#    Time: 35550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 80: FAIL (obtido = 0000000000000000, esperado = A0FD456A6A0CDB7E)
+#    Time: 36 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 81: FAIL (obtido = 0000000000000000, esperado = 46F85A773BB01E3C)
+#    Time: 36450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 82: FAIL (obtido = 0000000000000000, esperado = 5ABC117DF4F54EDB)
+#    Time: 36900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 83: FAIL (obtido = 0000000000000000, esperado = 155C81B5578FFD20)
+#    Time: 37350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 84: FAIL (obtido = 0000000000000000, esperado = BF0F42B4CEC2BA3A)
+#    Time: 37800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 85: FAIL (obtido = 0000000000000000, esperado = 8085E8FC8921F2A2)
+#    Time: 38250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 86: FAIL (obtido = 0000000000000000, esperado = 560B7978209C1860)
+#    Time: 38700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 87: FAIL (obtido = 0000000000000000, esperado = 0269F51B21CDFCFA)
+#    Time: 39150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 88: FAIL (obtido = 0000000000000000, esperado = 62A686DF6EB09DFF)
+#    Time: 39600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 89: FAIL (obtido = 0000000000000000, esperado = 69899BDD32C5A40C)
+#    Time: 40050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 90: FAIL (obtido = 0000000000000000, esperado = 882DD6980C36521E)
+#    Time: 40500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 91: FAIL (obtido = 0000000000000000, esperado = 540E00C4C791826F)
+#    Time: 40950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 92: FAIL (obtido = 0000000000000000, esperado = 4F1AF753A6E7E44B)
+#    Time: 41400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 93: FAIL (obtido = 0000000000000000, esperado = 622BE8C206C217CC)
+#    Time: 41850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 94: FAIL (obtido = 0000000000000000, esperado = 32A3801C73F9BEF9)
+#    Time: 42300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 95: FAIL (obtido = 0000000000000000, esperado = 3CA3992AF0CE6CF6)
+#    Time: 42750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 96: FAIL (obtido = 0000000000000000, esperado = 17AA2355348D7FD9)
+#    Time: 43200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 97: FAIL (obtido = 0000000000000000, esperado = 821ACA5C2F600179)
+#    Time: 43650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 98: FAIL (obtido = 0000000000000000, esperado = 69A0E3A72344E55C)
+#    Time: 44100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 99: FAIL (obtido = 0000000000000000, esperado = 87FE368EB941045D)
+#    Time: 44550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 100: FAIL (obtido = 0000000000000000, esperado = 59D9B8A5B0469594)
+#    Time: 45 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 101: FAIL (obtido = 0000000000000000, esperado = 7EC33395C98468B7)
+#    Time: 45450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 102: FAIL (obtido = 0000000000000000, esperado = 8F2A837747F147C8)
+#    Time: 45900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 103: FAIL (obtido = 0000000000000000, esperado = 8783C49D5885661C)
+#    Time: 46350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 104: FAIL (obtido = 0000000000000000, esperado = 3BC33AF35FEB5FE7)
+#    Time: 46800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 105: FAIL (obtido = 0000000000000000, esperado = 92D77894AEBAEBE4)
+#    Time: 47250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 106: FAIL (obtido = 0000000000000000, esperado = FCD6238E0999196A)
+#    Time: 47700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 107: FAIL (obtido = 0000000000000000, esperado = 8D0101488394B8F4)
+#    Time: 48150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 108: FAIL (obtido = 0000000000000000, esperado = ED5D67944EEE4865)
+#    Time: 48600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 109: FAIL (obtido = 0000000000000000, esperado = 76368B2A2BDCAD1B)
+#    Time: 49050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 110: FAIL (obtido = 0000000000000000, esperado = F14437480AACB084)
+#    Time: 49500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 111: FAIL (obtido = 0000000000000000, esperado = 9171A88D4EF0219B)
+#    Time: 49950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 112: FAIL (obtido = 0000000000000000, esperado = D45BBFF801A6D82B)
+#    Time: 50400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 113: FAIL (obtido = 0000000000000000, esperado = B85453B5AC585D01)
+#    Time: 50850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 114: FAIL (obtido = 0000000000000000, esperado = 96B92E75B79510F2)
+#    Time: 51300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 115: FAIL (obtido = 0000000000000000, esperado = 478D27D4E345F13A)
+#    Time: 51750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 116: FAIL (obtido = 0000000000000000, esperado = 40987F32E4E2CE09)
+#    Time: 52200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 117: FAIL (obtido = 0000000000000000, esperado = 19D3377BAC1A82EE)
+#    Time: 52650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 118: FAIL (obtido = 0000000000000000, esperado = 75C28B79F860DF50)
+#    Time: 53100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 119: FAIL (obtido = 0000000000000000, esperado = AB995FC529E131F9)
+#    Time: 53550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 120: FAIL (obtido = 0000000000000000, esperado = 1B11E989D32C9062)
+#    Time: 54 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 121: FAIL (obtido = 0000000000000000, esperado = 88127D2793BD61A8)
+#    Time: 54450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 122: FAIL (obtido = 0000000000000000, esperado = 0513ED17B6815CAA)
+#    Time: 54900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 123: FAIL (obtido = 0000000000000000, esperado = CD27335AC8F821EB)
+#    Time: 55350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 124: FAIL (obtido = 0000000000000000, esperado = 7061C865840F75D6)
+#    Time: 55800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 125: FAIL (obtido = 0000000000000000, esperado = 533AD9BCA08F384C)
+#    Time: 56250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 126: FAIL (obtido = 0000000000000000, esperado = 273F1D307E3B9C9B)
+#    Time: 56700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 127: FAIL (obtido = 0000000000000000, esperado = 5FFECB820832280A)
+#    Time: 57150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 128: FAIL (obtido = 0000000000000000, esperado = A44A1B8FBEAF2566)
+#    Time: 57600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 129: FAIL (obtido = 0000000000000000, esperado = 4EA50FE7E2A78425)
+#    Time: 58050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 130: FAIL (obtido = 0000000000000000, esperado = 3F23637E507E9740)
+#    Time: 58500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 131: FAIL (obtido = 0000000000000000, esperado = 19F23EF984545599)
+#    Time: 58950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 132: FAIL (obtido = 0000000000000000, esperado = 2C1EFEA0598545AB)
+#    Time: 59400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 133: FAIL (obtido = 0000000000000000, esperado = 4058F323ABBC844A)
+#    Time: 59850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 134: FAIL (obtido = 0000000000000000, esperado = 4898A49E8ED2AC14)
+#    Time: 60300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 135: FAIL (obtido = 0000000000000000, esperado = 29D41491C74F4E71)
+#    Time: 60750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 136: FAIL (obtido = 0000000000000000, esperado = 1D842418C2004CD2)
+#    Time: 61200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 137: FAIL (obtido = 0000000000000000, esperado = DFFB4CF943C018C0)
+#    Time: 61650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 138: FAIL (obtido = 0000000000000000, esperado = 2F24AE76009F3BD9)
+#    Time: 62100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 139: FAIL (obtido = 0000000000000000, esperado = 8123B0476F84876B)
+#    Time: 62550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 140: FAIL (obtido = 0000000000000000, esperado = FEDBA3073E6FF8E5)
+#    Time: 63 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 141: FAIL (obtido = 0000000000000000, esperado = 76FB716839DDC0A8)
+#    Time: 63450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 142: FAIL (obtido = 0000000000000000, esperado = 46EDCFC1EA687EAB)
+#    Time: 63900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 143: FAIL (obtido = 0000000000000000, esperado = F473867E9D142B77)
+#    Time: 64350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 144: FAIL (obtido = 0000000000000000, esperado = 2D861D5134163CEA)
+#    Time: 64800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 145: FAIL (obtido = 0000000000000000, esperado = D9D168E74B35C1C5)
+#    Time: 65250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 146: FAIL (obtido = 0000000000000000, esperado = 07F32207A959DACA)
+#    Time: 65700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 147: FAIL (obtido = 0000000000000000, esperado = DD41400DE89FFEC0)
+#    Time: 66150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 148: FAIL (obtido = 0000000000000000, esperado = 8A968ACE56349948)
+#    Time: 66600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 149: FAIL (obtido = 0000000000000000, esperado = 149B399BA04E8BAE)
+#    Time: 67050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 150: FAIL (obtido = 0000000000000000, esperado = 5B1CACEE511FDCED)
+#    Time: 67500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 151: FAIL (obtido = 0000000000000000, esperado = F52836B97984A077)
+#    Time: 67950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 152: FAIL (obtido = 0000000000000000, esperado = 096B15B8A5FE37C0)
+#    Time: 68400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 153: FAIL (obtido = 0000000000000000, esperado = E4A0455825413EC3)
+#    Time: 68850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 154: FAIL (obtido = 0000000000000000, esperado = C8D0E58F9F5694A4)
+#    Time: 69300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 155: FAIL (obtido = 0000000000000000, esperado = 21B93CD021213AF0)
+#    Time: 69750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 156: FAIL (obtido = 0000000000000000, esperado = 75F68888E3F59204)
+#    Time: 70200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 157: FAIL (obtido = 0000000000000000, esperado = 36E3DCCE8C46B57F)
+#    Time: 70650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 158: FAIL (obtido = 0000000000000000, esperado = 1EF9D9B93B09FCA6)
+#    Time: 71100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 159: FAIL (obtido = 0000000000000000, esperado = F730061DB24BB38C)
+#    Time: 71550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 160: FAIL (obtido = 0000000000000000, esperado = B79535A3DEAA1722)
+#    Time: 72 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 161: FAIL (obtido = 0000000000000000, esperado = 496483321FE56DB6)
+#    Time: 72450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 162: FAIL (obtido = 0000000000000000, esperado = 4F10E3A09E1B0519)
+#    Time: 72900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 163: FAIL (obtido = 0000000000000000, esperado = 2C974676CDD97957)
+#    Time: 73350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 164: FAIL (obtido = 0000000000000000, esperado = 88B256A5ECDE9C00)
+#    Time: 73800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 165: FAIL (obtido = 0000000000000000, esperado = E186FBA4A84E2896)
+#    Time: 74250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 166: FAIL (obtido = 0000000000000000, esperado = 67A518AEBD0D20FB)
+#    Time: 74700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 167: FAIL (obtido = 0000000000000000, esperado = 67D9DE414682C1B7)
+#    Time: 75150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 168: FAIL (obtido = 0000000000000000, esperado = DA37BBF8FEC4D14E)
+#    Time: 75600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 169: FAIL (obtido = 0000000000000000, esperado = B8DAD2C5A66956B9)
+#    Time: 76050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 170: FAIL (obtido = 0000000000000000, esperado = 18F0B9B6FD4C51B1)
+#    Time: 76500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 171: FAIL (obtido = 0000000000000000, esperado = D8F9480E91467F85)
+#    Time: 76950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 172: FAIL (obtido = 0000000000000000, esperado = 4E4BFBBFBDEE941B)
+#    Time: 77400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 173: FAIL (obtido = 0000000000000000, esperado = 8DE31627679EE7C0)
+#    Time: 77850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 174: FAIL (obtido = 0000000000000000, esperado = DE2A435EFAC70069)
+#    Time: 78300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 175: FAIL (obtido = 0000000000000000, esperado = FE1C5C24554156FE)
+#    Time: 78750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 176: FAIL (obtido = 0000000000000000, esperado = 562AFB7EAA5FAADF)
+#    Time: 79200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 177: FAIL (obtido = 0000000000000000, esperado = 95E0157293D263B6)
+#    Time: 79650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 178: FAIL (obtido = 0000000000000000, esperado = 0FEC24D944E2FC15)
+#    Time: 80100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 179: FAIL (obtido = 0000000000000000, esperado = E667FD62FDF75134)
+#    Time: 80550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 180: FAIL (obtido = 0000000000000000, esperado = 92480782FF243BD7)
+#    Time: 81 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 181: FAIL (obtido = 0000000000000000, esperado = D364A42A21898312)
+#    Time: 81450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 182: FAIL (obtido = 0000000000000000, esperado = 9BB7B0261F330CB2)
+#    Time: 81900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 183: FAIL (obtido = 0000000000000000, esperado = 53C37C9C8F61232E)
+#    Time: 82350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 184: FAIL (obtido = 0000000000000000, esperado = 3EBCFEC977447044)
+#    Time: 82800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 185: FAIL (obtido = 0000000000000000, esperado = 4584C5871AA4016F)
+#    Time: 83250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 186: FAIL (obtido = 0000000000000000, esperado = C48DA79F154C91DA)
+#    Time: 83700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 187: FAIL (obtido = 0000000000000000, esperado = 01A937C873C0244D)
+#    Time: 84150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 188: FAIL (obtido = 0000000000000000, esperado = BFE5E552F0E3A704)
+#    Time: 84600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 189: FAIL (obtido = 0000000000000000, esperado = EB6A963F0A73B46F)
+#    Time: 85050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 190: FAIL (obtido = 0000000000000000, esperado = ACBCA5215B2E4336)
+#    Time: 85500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 191: FAIL (obtido = 0000000000000000, esperado = 2229683FBB33355D)
+#    Time: 85950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 192: FAIL (obtido = 0000000000000000, esperado = 1BFBE10B8DB2F65A)
+#    Time: 86400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 193: FAIL (obtido = 0000000000000000, esperado = BDCCC1FDE406C73C)
+#    Time: 86850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 194: FAIL (obtido = 0000000000000000, esperado = FE7E4388F4B025CA)
+#    Time: 87300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 195: FAIL (obtido = 0000000000000000, esperado = 60CE12B4C4F6CD0E)
+#    Time: 87750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 196: FAIL (obtido = 0000000000000000, esperado = 5CD52DC3CF97B749)
+#    Time: 88200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 197: FAIL (obtido = 0000000000000000, esperado = CCFD1E86FFD3BBD8)
+#    Time: 88650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 198: FAIL (obtido = 0000000000000000, esperado = F22BFAABD6CAC779)
+#    Time: 89100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 199: FAIL (obtido = 0000000000000000, esperado = BA5F05522A4797EF)
+#    Time: 89550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 200: FAIL (obtido = 0000000000000000, esperado = 5E80E931A5EDE283)
+#    Time: 90 us  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 201: FAIL (obtido = 0000000000000000, esperado = B0E87EC1C6ED31A2)
+#    Time: 90450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 202: FAIL (obtido = 0000000000000000, esperado = E7F15B351EB25F03)
+#    Time: 90900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 203: FAIL (obtido = 0000000000000000, esperado = F4B8D0D703F71E56)
+#    Time: 91350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Error: Vetor 204: FAIL (obtido = 0000000000000000, esperado = 07F005F218C126FD)
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ==========================================
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ARQUITETURA: Iterative
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ROUNDS/CICLOS POR BLOCO: 44
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: TOTAL DE CICLOS (204 vetores): 8976
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: TEMPO TOTAL DE SIMULACAO: 91800000 ps
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: RESUMO: 0/204 aprovados
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ==========================================
+#    Time: 91800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Failure: FALHA NA VALIDACAO DA ARQUITETURA ITERATIVE!
+#    Time: 91800 ns  Iteration: 1  Process: /iterativetestbench/stim_proc File: C:/Users/Willian_AC/Desktop/SIMON-64-128/source/testbench/IterativeTestbench.vhd
+# Break in Process stim_proc at C:/Users/Willian_AC/Desktop/SIMON-64-128/source/testbench/IterativeTestbench.vhd line 141
+# Compile of Iterative.vhd was successful.
+# Compile of IterativeCtrl.vhd was successful.
+# Compile of IterativeOprt.vhd was successful.
+# Compile of Simon.vhd was successful.
+# Compile of IterativeTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+vsim -gui work.iterativetestbench
+# vsim -gui work.iterativetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.iterativetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(iterative)
+# Loading work.iterativeoprt(rtl)
+# Loading work.rounder(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.iterativectrl(rtl)
+# Compile of Iterative.vhd was successful.
+# Compile of IterativeCtrl.vhd was successful.
+# Compile of IterativeOprt.vhd was successful.
+# Compile of Simon.vhd was successful.
+# Compile of IterativeTestbench.vhd was successful.
+# Compile of Func.vhd was successful.
+# Compile of NextRoundKey.vhd was successful with warnings.
+# Compile of Round.vhd was successful.
+# Compile of Rounder.vhd was successful.
+# 9 compiles, 0 failed with no errors. 
+vsim -gui work.iterativetestbench
+# vsim -gui work.iterativetestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading work.iterativetestbench(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.simon(iterative)
+# Loading work.iterativeoprt(rtl)
+# Loading work.rounder(rtl)
+# Loading work.round(rtl)
+# Loading work.nextroundkey(rtl)
+# Loading work.func(rtl)
+# Loading work.iterativectrl(rtl)
+add wave *
+run 100 us
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /iterativetestbench/DUT/oprt/round/next_round_key
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /iterativetestbench/DUT/oprt/rounder
+# ** Note: Vetor 1: PASS (46 ciclos/rounds)
+#    Time: 470 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 2: PASS (46 ciclos/rounds)
+#    Time: 940 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 3: PASS (46 ciclos/rounds)
+#    Time: 1410 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 4: PASS (46 ciclos/rounds)
+#    Time: 1880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 5: PASS (46 ciclos/rounds)
+#    Time: 2350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 6: PASS (46 ciclos/rounds)
+#    Time: 2820 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 7: PASS (46 ciclos/rounds)
+#    Time: 3290 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 8: PASS (46 ciclos/rounds)
+#    Time: 3760 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 9: PASS (46 ciclos/rounds)
+#    Time: 4230 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 10: PASS (46 ciclos/rounds)
+#    Time: 4700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 11: PASS (46 ciclos/rounds)
+#    Time: 5170 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 12: PASS (46 ciclos/rounds)
+#    Time: 5640 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 13: PASS (46 ciclos/rounds)
+#    Time: 6110 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 14: PASS (46 ciclos/rounds)
+#    Time: 6580 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 15: PASS (46 ciclos/rounds)
+#    Time: 7050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 16: PASS (46 ciclos/rounds)
+#    Time: 7520 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 17: PASS (46 ciclos/rounds)
+#    Time: 7990 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 18: PASS (46 ciclos/rounds)
+#    Time: 8460 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 19: PASS (46 ciclos/rounds)
+#    Time: 8930 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 20: PASS (46 ciclos/rounds)
+#    Time: 9400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 21: PASS (46 ciclos/rounds)
+#    Time: 9870 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 22: PASS (46 ciclos/rounds)
+#    Time: 10340 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 23: PASS (46 ciclos/rounds)
+#    Time: 10810 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 24: PASS (46 ciclos/rounds)
+#    Time: 11280 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 25: PASS (46 ciclos/rounds)
+#    Time: 11750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 26: PASS (46 ciclos/rounds)
+#    Time: 12220 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 27: PASS (46 ciclos/rounds)
+#    Time: 12690 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 28: PASS (46 ciclos/rounds)
+#    Time: 13160 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 29: PASS (46 ciclos/rounds)
+#    Time: 13630 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 30: PASS (46 ciclos/rounds)
+#    Time: 14100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 31: PASS (46 ciclos/rounds)
+#    Time: 14570 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 32: PASS (46 ciclos/rounds)
+#    Time: 15040 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 33: PASS (46 ciclos/rounds)
+#    Time: 15510 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 34: PASS (46 ciclos/rounds)
+#    Time: 15980 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 35: PASS (46 ciclos/rounds)
+#    Time: 16450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 36: PASS (46 ciclos/rounds)
+#    Time: 16920 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 37: PASS (46 ciclos/rounds)
+#    Time: 17390 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 38: PASS (46 ciclos/rounds)
+#    Time: 17860 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 39: PASS (46 ciclos/rounds)
+#    Time: 18330 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 40: PASS (46 ciclos/rounds)
+#    Time: 18800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 41: PASS (46 ciclos/rounds)
+#    Time: 19270 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 42: PASS (46 ciclos/rounds)
+#    Time: 19740 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 43: PASS (46 ciclos/rounds)
+#    Time: 20210 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 44: PASS (46 ciclos/rounds)
+#    Time: 20680 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 45: PASS (46 ciclos/rounds)
+#    Time: 21150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 46: PASS (46 ciclos/rounds)
+#    Time: 21620 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 47: PASS (46 ciclos/rounds)
+#    Time: 22090 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 48: PASS (46 ciclos/rounds)
+#    Time: 22560 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 49: PASS (46 ciclos/rounds)
+#    Time: 23030 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 50: PASS (46 ciclos/rounds)
+#    Time: 23500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 51: PASS (46 ciclos/rounds)
+#    Time: 23970 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 52: PASS (46 ciclos/rounds)
+#    Time: 24440 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 53: PASS (46 ciclos/rounds)
+#    Time: 24910 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 54: PASS (46 ciclos/rounds)
+#    Time: 25380 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 55: PASS (46 ciclos/rounds)
+#    Time: 25850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 56: PASS (46 ciclos/rounds)
+#    Time: 26320 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 57: PASS (46 ciclos/rounds)
+#    Time: 26790 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 58: PASS (46 ciclos/rounds)
+#    Time: 27260 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 59: PASS (46 ciclos/rounds)
+#    Time: 27730 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 60: PASS (46 ciclos/rounds)
+#    Time: 28200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 61: PASS (46 ciclos/rounds)
+#    Time: 28670 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 62: PASS (46 ciclos/rounds)
+#    Time: 29140 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 63: PASS (46 ciclos/rounds)
+#    Time: 29610 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 64: PASS (46 ciclos/rounds)
+#    Time: 30080 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 65: PASS (46 ciclos/rounds)
+#    Time: 30550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 66: PASS (46 ciclos/rounds)
+#    Time: 31020 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 67: PASS (46 ciclos/rounds)
+#    Time: 31490 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 68: PASS (46 ciclos/rounds)
+#    Time: 31960 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 69: PASS (46 ciclos/rounds)
+#    Time: 32430 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 70: PASS (46 ciclos/rounds)
+#    Time: 32900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 71: PASS (46 ciclos/rounds)
+#    Time: 33370 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 72: PASS (46 ciclos/rounds)
+#    Time: 33840 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 73: PASS (46 ciclos/rounds)
+#    Time: 34310 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 74: PASS (46 ciclos/rounds)
+#    Time: 34780 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 75: PASS (46 ciclos/rounds)
+#    Time: 35250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 76: PASS (46 ciclos/rounds)
+#    Time: 35720 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 77: PASS (46 ciclos/rounds)
+#    Time: 36190 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 78: PASS (46 ciclos/rounds)
+#    Time: 36660 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 79: PASS (46 ciclos/rounds)
+#    Time: 37130 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 80: PASS (46 ciclos/rounds)
+#    Time: 37600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 81: PASS (46 ciclos/rounds)
+#    Time: 38070 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 82: PASS (46 ciclos/rounds)
+#    Time: 38540 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 83: PASS (46 ciclos/rounds)
+#    Time: 39010 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 84: PASS (46 ciclos/rounds)
+#    Time: 39480 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 85: PASS (46 ciclos/rounds)
+#    Time: 39950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 86: PASS (46 ciclos/rounds)
+#    Time: 40420 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 87: PASS (46 ciclos/rounds)
+#    Time: 40890 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 88: PASS (46 ciclos/rounds)
+#    Time: 41360 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 89: PASS (46 ciclos/rounds)
+#    Time: 41830 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 90: PASS (46 ciclos/rounds)
+#    Time: 42300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 91: PASS (46 ciclos/rounds)
+#    Time: 42770 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 92: PASS (46 ciclos/rounds)
+#    Time: 43240 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 93: PASS (46 ciclos/rounds)
+#    Time: 43710 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 94: PASS (46 ciclos/rounds)
+#    Time: 44180 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 95: PASS (46 ciclos/rounds)
+#    Time: 44650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 96: PASS (46 ciclos/rounds)
+#    Time: 45120 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 97: PASS (46 ciclos/rounds)
+#    Time: 45590 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 98: PASS (46 ciclos/rounds)
+#    Time: 46060 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 99: PASS (46 ciclos/rounds)
+#    Time: 46530 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 100: PASS (46 ciclos/rounds)
+#    Time: 47 us  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 101: PASS (46 ciclos/rounds)
+#    Time: 47470 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 102: PASS (46 ciclos/rounds)
+#    Time: 47940 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 103: PASS (46 ciclos/rounds)
+#    Time: 48410 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 104: PASS (46 ciclos/rounds)
+#    Time: 48880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 105: PASS (46 ciclos/rounds)
+#    Time: 49350 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 106: PASS (46 ciclos/rounds)
+#    Time: 49820 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 107: PASS (46 ciclos/rounds)
+#    Time: 50290 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 108: PASS (46 ciclos/rounds)
+#    Time: 50760 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 109: PASS (46 ciclos/rounds)
+#    Time: 51230 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 110: PASS (46 ciclos/rounds)
+#    Time: 51700 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 111: PASS (46 ciclos/rounds)
+#    Time: 52170 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 112: PASS (46 ciclos/rounds)
+#    Time: 52640 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 113: PASS (46 ciclos/rounds)
+#    Time: 53110 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 114: PASS (46 ciclos/rounds)
+#    Time: 53580 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 115: PASS (46 ciclos/rounds)
+#    Time: 54050 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 116: PASS (46 ciclos/rounds)
+#    Time: 54520 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 117: PASS (46 ciclos/rounds)
+#    Time: 54990 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 118: PASS (46 ciclos/rounds)
+#    Time: 55460 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 119: PASS (46 ciclos/rounds)
+#    Time: 55930 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 120: PASS (46 ciclos/rounds)
+#    Time: 56400 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 121: PASS (46 ciclos/rounds)
+#    Time: 56870 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 122: PASS (46 ciclos/rounds)
+#    Time: 57340 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 123: PASS (46 ciclos/rounds)
+#    Time: 57810 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 124: PASS (46 ciclos/rounds)
+#    Time: 58280 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 125: PASS (46 ciclos/rounds)
+#    Time: 58750 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 126: PASS (46 ciclos/rounds)
+#    Time: 59220 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 127: PASS (46 ciclos/rounds)
+#    Time: 59690 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 128: PASS (46 ciclos/rounds)
+#    Time: 60160 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 129: PASS (46 ciclos/rounds)
+#    Time: 60630 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 130: PASS (46 ciclos/rounds)
+#    Time: 61100 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 131: PASS (46 ciclos/rounds)
+#    Time: 61570 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 132: PASS (46 ciclos/rounds)
+#    Time: 62040 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 133: PASS (46 ciclos/rounds)
+#    Time: 62510 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 134: PASS (46 ciclos/rounds)
+#    Time: 62980 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 135: PASS (46 ciclos/rounds)
+#    Time: 63450 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 136: PASS (46 ciclos/rounds)
+#    Time: 63920 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 137: PASS (46 ciclos/rounds)
+#    Time: 64390 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 138: PASS (46 ciclos/rounds)
+#    Time: 64860 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 139: PASS (46 ciclos/rounds)
+#    Time: 65330 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 140: PASS (46 ciclos/rounds)
+#    Time: 65800 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 141: PASS (46 ciclos/rounds)
+#    Time: 66270 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 142: PASS (46 ciclos/rounds)
+#    Time: 66740 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 143: PASS (46 ciclos/rounds)
+#    Time: 67210 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 144: PASS (46 ciclos/rounds)
+#    Time: 67680 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 145: PASS (46 ciclos/rounds)
+#    Time: 68150 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 146: PASS (46 ciclos/rounds)
+#    Time: 68620 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 147: PASS (46 ciclos/rounds)
+#    Time: 69090 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 148: PASS (46 ciclos/rounds)
+#    Time: 69560 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 149: PASS (46 ciclos/rounds)
+#    Time: 70030 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 150: PASS (46 ciclos/rounds)
+#    Time: 70500 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 151: PASS (46 ciclos/rounds)
+#    Time: 70970 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 152: PASS (46 ciclos/rounds)
+#    Time: 71440 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 153: PASS (46 ciclos/rounds)
+#    Time: 71910 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 154: PASS (46 ciclos/rounds)
+#    Time: 72380 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 155: PASS (46 ciclos/rounds)
+#    Time: 72850 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 156: PASS (46 ciclos/rounds)
+#    Time: 73320 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 157: PASS (46 ciclos/rounds)
+#    Time: 73790 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 158: PASS (46 ciclos/rounds)
+#    Time: 74260 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 159: PASS (46 ciclos/rounds)
+#    Time: 74730 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 160: PASS (46 ciclos/rounds)
+#    Time: 75200 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 161: PASS (46 ciclos/rounds)
+#    Time: 75670 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 162: PASS (46 ciclos/rounds)
+#    Time: 76140 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 163: PASS (46 ciclos/rounds)
+#    Time: 76610 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 164: PASS (46 ciclos/rounds)
+#    Time: 77080 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 165: PASS (46 ciclos/rounds)
+#    Time: 77550 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 166: PASS (46 ciclos/rounds)
+#    Time: 78020 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 167: PASS (46 ciclos/rounds)
+#    Time: 78490 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 168: PASS (46 ciclos/rounds)
+#    Time: 78960 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 169: PASS (46 ciclos/rounds)
+#    Time: 79430 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 170: PASS (46 ciclos/rounds)
+#    Time: 79900 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 171: PASS (46 ciclos/rounds)
+#    Time: 80370 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 172: PASS (46 ciclos/rounds)
+#    Time: 80840 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 173: PASS (46 ciclos/rounds)
+#    Time: 81310 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 174: PASS (46 ciclos/rounds)
+#    Time: 81780 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 175: PASS (46 ciclos/rounds)
+#    Time: 82250 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 176: PASS (46 ciclos/rounds)
+#    Time: 82720 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 177: PASS (46 ciclos/rounds)
+#    Time: 83190 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 178: PASS (46 ciclos/rounds)
+#    Time: 83660 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 179: PASS (46 ciclos/rounds)
+#    Time: 84130 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 180: PASS (46 ciclos/rounds)
+#    Time: 84600 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 181: PASS (46 ciclos/rounds)
+#    Time: 85070 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 182: PASS (46 ciclos/rounds)
+#    Time: 85540 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 183: PASS (46 ciclos/rounds)
+#    Time: 86010 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 184: PASS (46 ciclos/rounds)
+#    Time: 86480 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 185: PASS (46 ciclos/rounds)
+#    Time: 86950 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 186: PASS (46 ciclos/rounds)
+#    Time: 87420 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 187: PASS (46 ciclos/rounds)
+#    Time: 87890 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 188: PASS (46 ciclos/rounds)
+#    Time: 88360 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 189: PASS (46 ciclos/rounds)
+#    Time: 88830 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 190: PASS (46 ciclos/rounds)
+#    Time: 89300 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 191: PASS (46 ciclos/rounds)
+#    Time: 89770 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 192: PASS (46 ciclos/rounds)
+#    Time: 90240 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 193: PASS (46 ciclos/rounds)
+#    Time: 90710 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 194: PASS (46 ciclos/rounds)
+#    Time: 91180 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 195: PASS (46 ciclos/rounds)
+#    Time: 91650 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 196: PASS (46 ciclos/rounds)
+#    Time: 92120 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 197: PASS (46 ciclos/rounds)
+#    Time: 92590 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 198: PASS (46 ciclos/rounds)
+#    Time: 93060 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 199: PASS (46 ciclos/rounds)
+#    Time: 93530 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 200: PASS (46 ciclos/rounds)
+#    Time: 94 us  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 201: PASS (46 ciclos/rounds)
+#    Time: 94470 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 202: PASS (46 ciclos/rounds)
+#    Time: 94940 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 203: PASS (46 ciclos/rounds)
+#    Time: 95410 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: Vetor 204: PASS (46 ciclos/rounds)
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ==========================================
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ARQUITETURA: Iterative
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ROUNDS/CICLOS POR BLOCO: 46
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: TOTAL DE CICLOS (204 vetores): 9384
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: TEMPO TOTAL DE SIMULACAO: 95880000 ps
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: RESUMO: 204/204 aprovados
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+# ** Note: ==========================================
+#    Time: 95880 ns  Iteration: 1  Instance: /iterativetestbench
+
+
